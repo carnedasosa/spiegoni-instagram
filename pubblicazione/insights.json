@@ -1,26 +1,39 @@
 {
   "versione": 1,
-  "letto_il": "2026-11-30T04:08:26Z",
+  "letto_il": "2026-11-30T15:21:36Z",
   "account": {
     "username": "glispiegoni",
     "follower": 48,
     "seguiti": 5,
-    "post": 22
+    "post": 23
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "18002432099993504",
+      "permalink": "https://www.instagram.com/reel/DgXtoQUyJCo/",
+      "pubblicato_il": "2026-11-30T15:21:21+0000",
+      "tipo": "REELS",
+      "like": 0,
+      "commenti": 0,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 0
+    },
     {
       "media_id": "18078087554756209",
       "permalink": "https://www.instagram.com/reel/DgVQpqQBvgN/",
       "pubblicato_il": "2026-11-29T16:29:38+0000",
       "tipo": "REELS",
-      "like": 35,
+      "like": 41,
       "commenti": 0,
-      "copertura": 1442,
-      "visualizzazioni": 1580,
+      "copertura": 1556,
+      "visualizzazioni": 1727,
       "salvataggi": 3,
       "condivisioni": 1,
-      "interazioni": 40
+      "interazioni": 46
     },
     {
       "media_id": "18457675432120266",
@@ -29,8 +42,8 @@
       "tipo": "REELS",
       "like": 60,
       "commenti": 0,
-      "copertura": 2523,
-      "visualizzazioni": 2769,
+      "copertura": 2548,
+      "visualizzazioni": 2796,
       "salvataggi": 5,
       "condivisioni": 9,
       "interazioni": 74
@@ -43,7 +56,7 @@
       "like": 42,
       "commenti": 1,
       "copertura": 1543,
-      "visualizzazioni": 1819,
+      "visualizzazioni": 1821,
       "salvataggi": 5,
       "condivisioni": 3,
       "interazioni": 51
@@ -69,7 +82,7 @@
       "like": 32,
       "commenti": 0,
       "copertura": 1310,
-      "visualizzazioni": 1504,
+      "visualizzazioni": 1505,
       "salvataggi": 6,
       "condivisioni": 3,
       "interazioni": 42
@@ -186,7 +199,7 @@
       "like": 46,
       "commenti": 5,
       "copertura": 1709,
-      "visualizzazioni": 2000,
+      "visualizzazioni": 2001,
       "salvataggi": 8,
       "condivisioni": 2,
       "interazioni": 61
