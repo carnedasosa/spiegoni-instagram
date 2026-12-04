@@ -28,6 +28,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | lunedì 30 novembre 2026 16:00 | 37_autogrill | Made in Italy | pubblicato |
 | martedì 1 dicembre 2026 16:00 | 42_chatgpt | Tecnologia spiegata in 3D | pubblicato |
 | sabato 5 dicembre 2026 16:00 | 29_spotify_wrapped | Se è gratis, chi paga? | in calendario |
+| domenica 6 dicembre 2026 16:00 | 04_mcdonalds_burgerking | Brand contro brand | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -445,6 +446,22 @@ Non è un segreto: Spotify stessa chiama la condivisione un motore della sua cre
 Il video l'ho fatto tutto in codice, senza loghi né grafiche di Wrapped: non è affiliato a Spotify.
 
 #spotifywrapped #spotify #marketing
+
+## 04_mcdonalds_burgerking (domenica 6 dicembre 2026, 16:00)
+
+Commenta BURGER e ti mando la guida: cosa leggere prima di firmare un franchising, con i 6 controlli e la legge italiana.
+
+Da McDonald's paghi un panino, ma quasi mai lo paghi a McDonald's. Circa il 95% dei suoi ristoranti lo gestisce qualcun altro.
+
+Eppure nel 2025 McDonald's ha incassato 23,8 miliardi di euro. Più di un terzo sono affitti: 9,2 miliardi. Il trucco è il terreno. Nei mercati come l'Italia possiede circa il 56% dei terreni e l'80% degli edifici: il gestore ci entra in affitto e paga una percentuale delle vendite, tra affitto e royalty. Nel mondo fa quasi 13 euro su 100. Il contratto dura di solito vent'anni, poi terreno ed edificio restano all'azienda.
+
+Burger King fa il contrario: negli Stati Uniti e in Canada incassa più del doppio dalle royalty che dagli affitti (433 contro 193 milioni di euro).
+
+Numeri dai bilanci 2025 depositati in America (Form 10-K di McDonald's e di Restaurant Brands International), in euro al cambio medio BCE 2025.
+
+Video fatto tutto in codice, senza loghi, non affiliato a McDonald's, Burger King o Restaurant Brands International.
+
+#mcdonalds #burgerking #franchising
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 

@@ -149,6 +149,14 @@
       "regalo": "regali/wrapped_guida.pdf",
       "link": "https://drive.google.com/file/d/1jRyROJdqY5MjX4qgTdIQETt5AGEFBAdr/view",
       "testo": "Eccola! La guida per vedere cosa sa Spotify di te: come scaricare i tuoi dati in pochi minuti, cosa trovi nei file e quali impostazioni controllare: [PDF]. Se programmi, con quei file puoi farti il tuo Wrapped da solo."
+    },
+    {
+      "post": "04_mcdonalds_burgerking",
+      "keyword": "BURGER",
+      "attivo": true,
+      "regalo": "regali/burger_guida.pdf",
+      "link": "https://drive.google.com/file/d/1mB-bLAgYGLSyusm_y87gtvAHPnthkEok/view",
+      "testo": "Eccola! La guida per leggere un contratto di franchising prima di firmare: chi paga davvero un fast food, cosa ti deve dare l'azienda per legge 30 giorni prima, il conto della quota tra affitto e royalty e 6 controlli da spuntare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
     }
   ]
 }
