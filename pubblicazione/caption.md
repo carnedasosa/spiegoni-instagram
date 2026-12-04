@@ -22,11 +22,12 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | martedì 24 novembre 2026 16:00 | 62_spotify_apple_music | Brand contro brand | pubblicato |
 | mercoledì 25 novembre 2026 16:00 | 63_iliad_operatori | Brand contro brand | pubblicato |
 | giovedì 26 novembre 2026 16:00 | 64_capsule_moka | Brand contro brand | pubblicato |
-| venerdì 27 novembre 2026 16:00 | 65_redbull_monster | Brand contro brand | in calendario |
-| sabato 28 novembre 2026 16:00 | 14_casino | Il negozio ti sta manipolando | in calendario |
-| domenica 29 novembre 2026 16:00 | 49_lego | L'errore da miliardi | in calendario |
-| lunedì 30 novembre 2026 16:00 | 37_autogrill | Made in Italy | in calendario |
-| martedì 1 dicembre 2026 16:00 | 42_chatgpt | Tecnologia spiegata in 3D | in calendario |
+| venerdì 27 novembre 2026 16:00 | 65_redbull_monster | Brand contro brand | pubblicato |
+| sabato 28 novembre 2026 16:00 | 14_casino | Il negozio ti sta manipolando | pubblicato |
+| domenica 29 novembre 2026 16:00 | 49_lego | L'errore da miliardi | pubblicato |
+| lunedì 30 novembre 2026 16:00 | 37_autogrill | Made in Italy | pubblicato |
+| martedì 1 dicembre 2026 16:00 | 42_chatgpt | Tecnologia spiegata in 3D | pubblicato |
+| sabato 5 dicembre 2026 16:00 | 29_spotify_wrapped | Se è gratis, chi paga? | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -428,6 +429,22 @@ Trucco 1, la temperatura. È un parametro delle API di OpenAI, da 0 a 2: bassa, 
 Video fatto tutto in codice, explainer indipendente: nessun logo e nessuna schermata di OpenAI.
 
 #chatgpt #intelligenzaartificiale #tecnologia
+
+## 29_spotify_wrapped (sabato 5 dicembre 2026, 16:00)
+
+Commenta WRAPPED e ti mando la guida: cosa sa Spotify di te, come scaricare i tuoi dati e quali impostazioni controllare.
+
+Ogni dicembre lo stesso giorno il feed si riempie di Spotify Wrapped. Nel 2025 lo hanno aperto oltre 300 milioni di persone, con più di 630 milioni di condivisioni sui social. Sono numeri di Spotify, dai risultati di febbraio 2026.
+
+Nel 2015 si chiamava ancora Year in Music e lo usarono più di 5 milioni di persone.
+
+Perché lo condividiamo tutti? Le schede sono già verticali, come una storia. Ti dicono chi sei, non solo cosa hai ascoltato. E arrivano a tutti insieme.
+
+Non è un segreto: Spotify stessa chiama la condivisione un motore della sua crescita. È marketing dichiarato. E funziona.
+
+Il video l'ho fatto tutto in codice, senza loghi né grafiche di Wrapped: non è affiliato a Spotify.
+
+#spotifywrapped #spotify #marketing
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 

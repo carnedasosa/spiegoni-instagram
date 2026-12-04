@@ -141,6 +141,14 @@
       "regalo": "regali/lattina_guida.pdf",
       "link": "https://drive.google.com/file/d/1X67AS6v8zh3zbj9qKw_T4q2bWEpqJ2Uk/view",
       "testo": "Eccola! La guida per sapere quanto paghi davvero la tua lattina: il prezzo al litro di Red Bull, Monster e Coca-Cola, i 3 trucchi del video con come difenderti, il calcolo da fare su qualunque bibita e quanto spendi in un anno: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
+    },
+    {
+      "post": "29_spotify_wrapped",
+      "keyword": "WRAPPED",
+      "attivo": true,
+      "regalo": "regali/wrapped_guida.pdf",
+      "link": "https://drive.google.com/file/d/1jRyROJdqY5MjX4qgTdIQETt5AGEFBAdr/view",
+      "testo": "Eccola! La guida per vedere cosa sa Spotify di te: come scaricare i tuoi dati in pochi minuti, cosa trovi nei file e quali impostazioni controllare: [PDF]. Se programmi, con quei file puoi farti il tuo Wrapped da solo."
     }
   ]
 }

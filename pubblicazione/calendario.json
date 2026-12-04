@@ -186,6 +186,14 @@
       "caption": "Commenta IA e ti mando il codice e il prompt di questa scena: 3 barre e una manopola che scelgono la parola.\n\nOgni minuto le API di OpenAI elaborano oltre 15 miliardi di token, pezzi di parola. Sembra che ChatGPT sappia già la risposta, invece la scrive un pezzo alla volta. Allora come funziona ChatGPT quando sceglie il pezzo dopo? Tre trucchi.\n\nTrucco 3, il testo diventa numeri. Nel Tokenizer di OpenAI (GPT-5.x) la parola \"intelligenza\", a metà frase, si spezza in tre token: 677, 160125 e 2051.\n\nTrucco 2, una classifica. Per ogni pezzo nuovo il modello dà una probabilità a ogni candidato. Le percentuali del video sono un esempio.\n\nTrucco 1, la temperatura. È un parametro delle API di OpenAI, da 0 a 2: bassa, sceglie quasi sempre il primo; alta, pesca più in basso. Anche per questo la stessa domanda può avere risposte diverse.\n\nÈ una semplificazione, in parole povere: io l'ho disegnata in 3D per vedere un modello di linguaggio che scrive, una parola alla volta.\n\nVideo fatto tutto in codice, explainer indipendente: nessun logo e nessuna schermata di OpenAI.\n\n#chatgpt #intelligenzaartificiale #tecnologia"
     },
     {
+      "id": "29_spotify_wrapped",
+      "quando": "2026-12-05T16:00",
+      "rubrica": "Se è gratis, chi paga?",
+      "video": "29_spotify_wrapped.mp4",
+      "copertina": "29_spotify_wrapped-cover.jpg",
+      "caption": "Commenta WRAPPED e ti mando la guida: cosa sa Spotify di te, come scaricare i tuoi dati e quali impostazioni controllare.\n\nOgni dicembre lo stesso giorno il feed si riempie di Spotify Wrapped. Nel 2025 lo hanno aperto oltre 300 milioni di persone, con più di 630 milioni di condivisioni sui social. Sono numeri di Spotify, dai risultati di febbraio 2026.\n\nNel 2015 si chiamava ancora Year in Music e lo usarono più di 5 milioni di persone.\n\nPerché lo condividiamo tutti? Le schede sono già verticali, come una storia. Ti dicono chi sei, non solo cosa hai ascoltato. E arrivano a tutti insieme.\n\nNon è un segreto: Spotify stessa chiama la condivisione un motore della sua crescita. È marketing dichiarato. E funziona.\n\nIl video l'ho fatto tutto in codice, senza loghi né grafiche di Wrapped: non è affiliato a Spotify.\n\n#spotifywrapped #spotify #marketing"
+    },
+    {
       "id": "26_palestra",
       "quando": "2027-01-04T16:00",
       "rubrica": "Se è gratis, chi paga?",
