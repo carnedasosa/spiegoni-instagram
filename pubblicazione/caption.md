@@ -29,6 +29,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | martedì 1 dicembre 2026 16:00 | 42_chatgpt | Tecnologia spiegata in 3D | pubblicato |
 | sabato 5 dicembre 2026 16:00 | 29_spotify_wrapped | Se è gratis, chi paga? | in calendario |
 | domenica 6 dicembre 2026 16:00 | 04_mcdonalds_burgerking | Brand contro brand | in calendario |
+| lunedì 7 dicembre 2026 16:00 | 23_revolut | Se è gratis, chi paga? | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -462,6 +463,24 @@ Numeri dai bilanci 2025 depositati in America (Form 10-K di McDonald's e di Rest
 Video fatto tutto in codice, senza loghi, non affiliato a McDonald's, Burger King o Restaurant Brands International.
 
 #mcdonalds #burgerking #franchising
+
+## 23_revolut (lunedì 7 dicembre 2026, 16:00)
+
+Commenta BANCA e ti mando la guida: quanto costa davvero un conto gratis, con i piani in un anno e 6 domande da farti.
+
+Revolut ti dà il conto gratis. Eppure nel 2025 ha incassato 5,3 miliardi di euro. Chi paga?
+
+Su 100 euro di ricavi, 76 sono commissioni. La voce più grande sono i pagamenti con carta, 1,2 miliardi: a ogni pagamento c'è una piccola commissione dal lato del negozio, che in Europa la legge limita allo 0,2% per le carte di debito.
+
+Poi il cambio valuta. Col piano gratis non costa niente in più fino a 1.000 euro al mese, dal lunedì al venerdì. Nel fine settimana, più 1%.
+
+E i piani: Plus, Premium, Metal e Ultra, da 3,99 a 55 euro al mese. Gli abbonamenti nel 2025 valevano 827 milioni. I soldi lasciati sul conto lavorano anche loro: interessi per 1,1 miliardi.
+
+Numeri dal bilancio 2025 di Revolut, in euro al cambio medio BCE; prezzi e limiti dal sito italiano, 4 dicembre 2026. Non è un consiglio finanziario.
+
+Video fatto tutto in codice, senza loghi, non affiliato a Revolut.
+
+#revolut #contocorrente #fintech
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
