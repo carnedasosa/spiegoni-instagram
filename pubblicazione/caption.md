@@ -30,6 +30,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | sabato 5 dicembre 2026 16:00 | 29_spotify_wrapped | Se è gratis, chi paga? | in calendario |
 | domenica 6 dicembre 2026 16:00 | 04_mcdonalds_burgerking | Brand contro brand | in calendario |
 | lunedì 7 dicembre 2026 16:00 | 23_revolut | Se è gratis, chi paga? | in calendario |
+| martedì 8 dicembre 2026 16:00 | 19_cinema | Il negozio ti sta manipolando | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -481,6 +482,24 @@ Numeri dal bilancio 2025 di Revolut, in euro al cambio medio BCE; prezzi e limit
 Video fatto tutto in codice, senza loghi, non affiliato a Revolut.
 
 #revolut #contocorrente #fintech
+
+## 19_cinema (martedì 8 dicembre 2026, 16:00)
+
+Commenta POPCORN e ti mando la guida: il conto della serata al cinema, dove va ogni euro e 6 domande prima di pagare.
+
+Al cinema il biglietto rende poco. I soldi veri sono nei popcorn.
+
+Prendi AMC, il più grande circuito di cinema del mondo, con sale anche in Italia. Nel 2025 ha incassato 2,3 miliardi di euro dai biglietti e 1,5 da cibo e bibite.
+
+Il biglietto si divide: il 48% va a chi distribuisce il film. Sui popcorn è il contrario. Su 10 euro di cibo e bibite, il cibo costa circa 2 euro. E prima del film ci sono gli spot: con le altre entrate fanno 464 milioni.
+
+Il conto finale? Su 10 euro di biglietto al cinema restano 5,20 euro. Su 10 euro di popcorn, 8. Prima di personale e affitti, non è l'utile.
+
+Numeri dal bilancio 2025 di AMC (Form 10-K), in euro al cambio medio BCE 2025.
+
+Video fatto tutto in codice, senza loghi, non affiliato ad AMC, Odeon o UCI Cinemas.
+
+#cinema #popcorn #marketing
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
