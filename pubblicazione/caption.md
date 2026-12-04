@@ -495,6 +495,8 @@ Il biglietto si divide: il 48% va a chi distribuisce il film. Sui popcorn è il 
 
 Il conto finale? Su 10 euro di biglietto al cinema restano 5,20 euro. Su 10 euro di popcorn, 8. Prima di personale e affitti, non è l'utile.
 
+In totale le due voci si equivalgono, circa 1,2 miliardi di euro a testa dopo film e cibo: la differenza sta in ogni euro che spendi.
+
 Numeri dal bilancio 2025 di AMC (Form 10-K), in euro al cambio medio BCE 2025.
 
 Video fatto tutto in codice, senza loghi, non affiliato ad AMC, Odeon o UCI Cinemas.
