@@ -1,14 +1,27 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-05T12:35:51Z",
+  "letto_il": "2026-12-05T15:22:24Z",
   "account": {
     "username": "glispiegoni",
     "follower": 48,
     "seguiti": 5,
-    "post": 24
+    "post": 25
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "18113363039309407",
+      "permalink": "https://www.instagram.com/reel/DgklquzNmC-/",
+      "pubblicato_il": "2026-12-05T15:21:57+0000",
+      "tipo": "REELS",
+      "like": 0,
+      "commenti": 0,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 0
+    },
     {
       "media_id": "18118346795468567",
       "permalink": "https://www.instagram.com/reel/DgaSbaRpZLn/",
