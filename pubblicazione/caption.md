@@ -27,10 +27,11 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | domenica 29 novembre 2026 16:00 | 49_lego | L'errore da miliardi | pubblicato |
 | lunedì 30 novembre 2026 16:00 | 37_autogrill | Made in Italy | pubblicato |
 | martedì 1 dicembre 2026 16:00 | 42_chatgpt | Tecnologia spiegata in 3D | pubblicato |
-| sabato 5 dicembre 2026 16:00 | 29_spotify_wrapped | Se è gratis, chi paga? | in calendario |
+| sabato 5 dicembre 2026 16:00 | 29_spotify_wrapped | Se è gratis, chi paga? | pubblicato |
 | domenica 6 dicembre 2026 16:00 | 04_mcdonalds_burgerking | Brand contro brand | in calendario |
 | lunedì 7 dicembre 2026 16:00 | 23_revolut | Se è gratis, chi paga? | in calendario |
 | martedì 8 dicembre 2026 16:00 | 19_cinema | Il negozio ti sta manipolando | in calendario |
+| mercoledì 9 dicembre 2026 16:00 | 11_nike_adidas | Brand contro brand | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -502,6 +503,24 @@ Numeri dal bilancio 2025 di AMC (Form 10-K), in euro al cambio medio BCE 2025.
 Video fatto tutto in codice, senza loghi, non affiliato ad AMC, Odeon o UCI Cinemas.
 
 #cinema #popcorn #marketing
+
+## 11_nike_adidas (mercoledì 9 dicembre 2026, 16:00)
+
+Commenta SNEAKER e ti mando la guida: dove vanno 100 euro di scarpe e 6 domande prima di comprarle.
+
+Un paio di Air Force 1 costa 119,99 euro (sito Nike Italia, 6 dicembre 2026). Eppure Nike le scarpe quasi mai le fabbrica lei.
+
+Nell'ultimo anno fiscale ha incassato 39,8 miliardi di euro. Adidas, nel 2025, 24,8.
+
+Le fabbriche sono di altri: le scarpe le fanno aziende esterne, il 52% in Vietnam. Poi gli atleti. In pubblicità e sponsor Nike ha speso 4,1 miliardi di euro, Adidas 3,1. E il negozio: su 100 euro di vendite del marchio, 39 passano dai negozi e dal sito di Nike, senza nessuno in mezzo.
+
+Il conto finale? Su 100 euro incassati, a Nike il prodotto ne costa 57. Ad Adidas 48. È il costo del venduto di tutto il gruppo, con trasporto e magazzino. Non è il costo di fabbrica del tuo paio.
+
+Nessun tifo. Sono i bilanci: Nike da giugno 2025 a maggio 2026 (Form 10-K, in euro al cambio medio BCE del periodo), Adidas 2025.
+
+Video fatto tutto in codice, senza loghi, non affiliato a Nike o Adidas.
+
+#nike #adidas #sneakers
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
