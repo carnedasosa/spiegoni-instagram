@@ -33,6 +33,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | martedì 8 dicembre 2026 16:00 | 19_cinema | Il negozio ti sta manipolando | in calendario |
 | mercoledì 9 dicembre 2026 16:00 | 11_nike_adidas | Brand contro brand | in calendario |
 | giovedì 10 dicembre 2026 16:00 | 22_vinted | Se è gratis, chi paga? | in calendario |
+| venerdì 11 dicembre 2026 16:00 | 17_duty_free | Il negozio ti sta manipolando | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -542,6 +543,24 @@ Non è un'accusa. Comprare usato conviene spesso, se guardi il totale e non il p
 Video fatto tutto in codice, senza loghi, non affiliato a Vinted.
 
 #vinted #secondamano #risparmio
+
+## 17_duty_free (venerdì 11 dicembre 2026, 16:00)
+
+Commenta GATE e ti mando la guida: quando il duty free è davvero senza tasse e 6 controlli prima di comprare in aeroporto.
+
+Duty free vuol dire senza tasse. Eppure in aeroporto non tutto lo è.
+
+Prendi Avolta, il più grande gruppo al mondo di negozi per chi viaggia, presente anche in Italia. Nel 2025, su 100 euro venduti nei suoi negozi, 56 erano duty free. Gli altri 44 no, tasse comprese.
+
+Poi c'è l'affitto. Su 100 euro incassati, 26 vanno a chi concede lo spazio, come l'aeroporto. Il caffè: nel duty free di Bergamo c'è un bar, e per Avolta invoglia i clienti a continuare a girare tra gli scaffali. E il tempo. Avolta scrive che i negozi connessi aumentano quello che ci passi dentro.
+
+Il conto finale? Su 100 euro la merce ne costa 35, l'affitto 26 e al gruppo ne restano circa 10, prima di ammortamenti e imposte.
+
+Sono medie di tutto il gruppo, bar e autostrade compresi, dal bilancio 2025. E la regola è dell'Unione europea: gli acquisti esenti valgono per chi parte verso un paese fuori dall'UE.
+
+Video fatto tutto in codice, senza loghi, non affiliato ad Avolta né agli aeroporti.
+
+#dutyfree #aeroporto #viaggi
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
