@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-06T15:51:09Z",
+  "letto_il": "2026-12-06T19:14:05Z",
   "account": {
     "username": "glispiegoni",
-    "follower": 48,
+    "follower": 54,
     "seguiti": 5,
     "post": 26
   },
@@ -14,13 +14,13 @@
       "permalink": "https://www.instagram.com/reel/DgnKdLDh1OG/",
       "pubblicato_il": "2026-12-06T15:21:51+0000",
       "tipo": "REELS",
-      "like": 0,
+      "like": 13,
       "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 70,
-      "salvataggi": 0,
-      "condivisioni": 0,
-      "interazioni": 0
+      "copertura": 1127,
+      "visualizzazioni": 1280,
+      "salvataggi": 7,
+      "condivisioni": 3,
+      "interazioni": 23
     },
     {
       "media_id": "18113363039309407",
@@ -29,8 +29,8 @@
       "tipo": "REELS",
       "like": 12,
       "commenti": 0,
-      "copertura": 394,
-      "visualizzazioni": 455,
+      "copertura": 396,
+      "visualizzazioni": 458,
       "salvataggi": 3,
       "condivisioni": 0,
       "interazioni": 15
@@ -42,8 +42,8 @@
       "tipo": "REELS",
       "like": 1,
       "commenti": 0,
-      "copertura": 326,
-      "visualizzazioni": 336,
+      "copertura": 327,
+      "visualizzazioni": 337,
       "salvataggi": 0,
       "condivisioni": 0,
       "interazioni": 1
@@ -55,8 +55,8 @@
       "tipo": "REELS",
       "like": 22,
       "commenti": 0,
-      "copertura": 1239,
-      "visualizzazioni": 1366,
+      "copertura": 1240,
+      "visualizzazioni": 1367,
       "salvataggi": 1,
       "condivisioni": 0,
       "interazioni": 23
@@ -68,8 +68,8 @@
       "tipo": "REELS",
       "like": 45,
       "commenti": 0,
-      "copertura": 1626,
-      "visualizzazioni": 1814,
+      "copertura": 1628,
+      "visualizzazioni": 1815,
       "salvataggi": 6,
       "condivisioni": 1,
       "interazioni": 54
@@ -81,8 +81,8 @@
       "tipo": "REELS",
       "like": 63,
       "commenti": 2,
-      "copertura": 2625,
-      "visualizzazioni": 2886,
+      "copertura": 2627,
+      "visualizzazioni": 2888,
       "salvataggi": 5,
       "condivisioni": 9,
       "interazioni": 80
@@ -276,8 +276,8 @@
       "tipo": "REELS",
       "like": 5,
       "commenti": 0,
-      "copertura": 17,
-      "visualizzazioni": 27,
+      "copertura": 18,
+      "visualizzazioni": 28,
       "salvataggi": 0,
       "condivisioni": 0,
       "interazioni": 5
