@@ -32,6 +32,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | lunedì 7 dicembre 2026 16:00 | 23_revolut | Se è gratis, chi paga? | in calendario |
 | martedì 8 dicembre 2026 16:00 | 19_cinema | Il negozio ti sta manipolando | in calendario |
 | mercoledì 9 dicembre 2026 16:00 | 11_nike_adidas | Brand contro brand | in calendario |
+| giovedì 10 dicembre 2026 16:00 | 22_vinted | Se è gratis, chi paga? | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -521,6 +522,26 @@ Nessun tifo. Sono i bilanci: Nike da giugno 2025 a maggio 2026 (Form 10-K, in eu
 Video fatto tutto in codice, senza loghi, non affiliato a Nike o Adidas.
 
 #nike #adidas #sneakers
+
+## 22_vinted (giovedì 10 dicembre 2026, 16:00)
+
+Commenta ARMADIO e ti mando la guida: quanto paghi davvero su Vinted e 6 controlli prima di comprare.
+
+Su Vinted vendere è gratis. Allora chi paga? Tu, quando compri.
+
+Nel 2025 sulla piattaforma è passata merce per 10,8 miliardi di euro, e Vinted ha incassato 1,1 miliardi.
+
+La commissione la paga chi compra: di solito il 5% più 70 centesimi (Centro assistenza di Vinted, 6 dicembre 2026). Una maglietta da 10 euro diventa 11,20. Poi c'è la spedizione. Anche l'etichetta la paga chi compra, e in Europa i punti di ritiro sono più di 500 mila.
+
+E le notifiche. Quando chi vende abbassa un prezzo, ai suoi follower arriva un avviso.
+
+Il conto finale? Su 100 euro di merce Vinted ne incassa circa 10, contando tutti i ricavi del gruppo. Di utile restano circa 60 centesimi. Sono conti miei sui risultati 2025.
+
+Non è un'accusa. Comprare usato conviene spesso, se guardi il totale e non il prezzo dell'annuncio.
+
+Video fatto tutto in codice, senza loghi, non affiliato a Vinted.
+
+#vinted #secondamano #risparmio
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 

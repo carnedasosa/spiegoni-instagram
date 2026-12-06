@@ -1,186 +1,194 @@
 {
-  "_nota": "Keyword dei DM automatici (dm_keyword.py), al posto di ManyChat (mai usato). attivo=false spegne una keyword. [PDF] nel testo diventa il link.",
-  "risposte_pubbliche": [
-    "Fatto, ti ho scritto in DM.",
-    "Te l'ho mandato in DM. Se non lo vedi, guarda tra le richieste di messaggi.",
-    "Controlla i DM: è lì."
-  ],
-  "keyword": [
-    {
-      "post": "20_black_friday",
-      "keyword": "SCONTO",
-      "attivo": true,
-      "regalo": "regali/sconto_checklist.pdf",
-      "link": "https://drive.google.com/file/d/13HuteiJLaxVnh6__k9jXlPjMb2D1zS0d/view",
-      "testo": "Eccola! La checklist per smascherare uno sconto finto: 5 controlli, due minuti prima di pagare: [PDF]. Se hai poco tempo, parti dal controllo 2: lo sconto vero si calcola sul prezzo più basso degli ultimi 30 giorni, non sul prezzo barrato."
-    },
-    {
-      "post": "60_oro_cubo",
-      "keyword": "ORO",
-      "attivo": true,
-      "regalo": "regali/oro_calcolo.pdf",
-      "link": "https://drive.google.com/file/d/1727ydsowxi7V_FstdxQpB0mz1q9F8aYM/view",
-      "testo": "Eccolo! Il calcolo del cubo d'oro, passo per passo, con le fonti e le date: [PDF]. Se vuoi rifarlo tu sono quattro operazioni. Questo è il primo \"Quanto è grande\": se ti è piaciuto, salvalo e dimmi che numero vuoi vedere nel prossimo."
-    },
-    {
-      "post": "39_google_maps",
-      "keyword": "MAPPA",
-      "attivo": true,
-      "regalo": "regali/mappa_scena.pdf",
-      "link": "https://drive.google.com/file/d/1NWnwlSKIRlqpcFutZGeFk9gcUaa2JpLI/view",
-      "testo": "Eccolo! Il codice e il prompt della scena del reel su Google Maps: la città vista dall'alto e la strada che diventa rossa, con il prompt da copiare e il codice spiegato: [PDF]. Se ti è utile, salva il reel: arrivano altri \"3 trucchi\"."
-    },
-    {
-      "post": "18_menu",
-      "keyword": "MENU",
-      "attivo": true,
-      "regalo": "regali/menu_guida.pdf",
-      "link": "https://drive.google.com/file/d/1zo6ag3Qnyq-LB-MqZ8xgQYIdWyS71bBs/view",
-      "testo": "Eccola! La guida per leggere il menù senza farti guidare: i 3 trucchi del video con gli studi e 5 domande da farti prima di ordinare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altri trucchi dei negozi."
-    },
-    {
-      "post": "06_starbucks_bar",
-      "keyword": "CAFFE",
-      "attivo": true,
-      "regalo": "regali/brief/06_Starbucks_vs_bar_italiano_-_3_Trucchi_-_BRIEF.pdf",
-      "link": "https://drive.google.com/file/d/1RGU7rRWoSO27G4mlJf-3lotHKM5aJRqK/view",
-      "testo": "Eccolo! Il brief con cui ho fatto il reel su Starbucks e il bar: copione, scene, voce, musica e fonti, pronto da dare a Claude Code: [PDF]. Se ti è utile, salva il reel: arrivano altri \"3 trucchi\"."
-    },
-    {
-      "post": "21_duolingo",
-      "keyword": "GUFO",
-      "attivo": true,
-      "regalo": "regali/duolingo_guida.pdf",
-      "link": "https://drive.google.com/file/d/1l7iVij1Feh9_0SueL62Sjl5ettiXbksE/view",
-      "testo": "Ecco la guida: [PDF]. Dentro trovi i 3 trucchi del video con le fonti e come usarli a tuo favore, 5 impostazioni da controllare in dieci minuti (a che ora arriva il promemoria, lo Streak Freeze, la data di rinnovo dell'abbonamento) e come si disdice Super: cancellare l'app non basta."
-    },
-    {
-      "post": "44_contactless",
-      "keyword": "NFC",
-      "attivo": true,
-      "regalo": "regali/nfc_scena.pdf",
-      "link": "https://drive.google.com/file/d/1JeMDJBUIvnJE30diFYwuJ0YCPBMYHqKu/view",
-      "testo": "Eccolo! Il codice e il prompt della scena del reel sul contactless: la carta ai raggi X con la bobina, il campo del POS e il chip che si accende, con il prompt da copiare e il codice spiegato: [PDF]. Se ti è utile, salva il reel: arrivano altri \"3 trucchi\"."
-    },
-    {
-      "post": "14_casino",
-      "keyword": "FICHE",
-      "attivo": true,
-      "regalo": "regali/casino_guida.pdf",
-      "link": "https://drive.google.com/file/d/1hnf3sdHqqq-VjmbR_7dnV7gW5mw9wc22/view",
-      "testo": "Ecco la guida: [PDF]. Dentro trovi i 3 trucchi della sala con le fonti, 5 limiti da decidere prima di entrare e i recapiti se il gioco ti sta prendendo la mano: il Telefono Verde dell'Istituto Superiore di Sanità è 800 55 88 22, gratuito e anonimo."
-    },
-    {
-      "post": "49_lego",
-      "keyword": "MATTONCINO",
-      "attivo": true,
-      "regalo": "regali/brief/49_LEGO_-_3_Trucchi_-_BRIEF.pdf",
-      "link": "https://drive.google.com/file/d/1RiWOIDIOAN0zUeOm0BPFt-5TcYQZfzdQ/view",
-      "testo": "Eccolo! Il brief con cui ho fatto il reel su LEGO: idea, copione, beat sheet, voce, musica e fonti: [PDF]. Se ti è utile, salva il reel: nella serie \"L'errore da miliardi\" arrivano altri casi."
-    },
-    {
-      "post": "37_autogrill",
-      "keyword": "PANINO",
-      "attivo": true,
-      "regalo": "regali/brief/37_Il_panino_in_autostrada_-_3_Trucchi_-_BRIEF.pdf",
-      "link": "https://drive.google.com/file/d/1txfD1WL1Z5SAPJe2VZkvzkhwjqGbGKiq/view",
-      "testo": "Eccolo! Il brief PDF del video sul panino in autostrada: copione, inquadrature, musica, fonti e le lezioni di quello che ho cambiato strada facendo: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre storie Made in Italy."
-    },
-    {
-      "post": "42_chatgpt",
-      "keyword": "IA",
-      "attivo": true,
-      "regalo": "regali/ia_scena.pdf",
-      "link": "https://drive.google.com/file/d/17-GvvlIrl15hGjWVolq31yNtoWm94bco/view",
-      "testo": "Eccolo! Il codice e il prompt della scena del reel su ChatGPT: le tre barre che scelgono la parola e la manopola della temperatura, con il prompt da copiare in un'AI che scrive codice e il codice spiegato: [PDF]. Se ti è utile, salva il reel: arrivano altri \"3 trucchi\"."
-    },
-    {
-      "post": "26_palestra",
-      "keyword": "PALESTRA",
-      "attivo": true,
-      "regalo": "regali/palestra_guida.pdf",
-      "link": "https://drive.google.com/file/d/1ofSIxJT_nMrjGPW6XmQI01rWZRmsnJOv/view",
-      "testo": "Ecco la guida: [PDF]. Dentro trovi il conto da fare prima dell'annuale (quota al mese diviso le volte che ci vai davvero), i 3 trucchi con le fonti, 6 domande da fare alla reception e cosa dice la legge sul rinnovo automatico: dal 31 dicembre 2023 devono avvisarti 30 giorni prima della scadenza."
-    },
-    {
-      "post": "61_playstation_nintendo",
-      "keyword": "CONSOLE",
-      "attivo": true,
-      "regalo": "regali/console_guida.pdf",
-      "link": "https://drive.google.com/file/d/1QZWj5oLPzqXvyIOV8Cs9PFjgEwvgdNaM/view",
-      "testo": "Eccola! La guida per spendere meno per giocare: dove stanno davvero i soldi, i 3 trucchi del video con come difenderti, 6 controlli prima di comprare e le regole su rimborsi e limiti di spesa: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
-    },
-    {
-      "post": "62_spotify_apple_music",
-      "keyword": "PLAYLIST",
-      "attivo": true,
-      "regalo": "regali/playlist_guida.pdf",
-      "link": "https://drive.google.com/file/d/1Y_9PLoxEEH2TySSdb1KwSablZYYyQb59/view",
-      "testo": "Eccola! La guida per pagare meno la musica: dove vanno davvero i tuoi 11,99 euro, i 3 trucchi del video con come difenderti, i prezzi di Spotify e Apple Music a confronto (anche a testa) e come si disdice senza sorprese: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
-    },
-    {
-      "post": "63_iliad_operatori",
-      "keyword": "SIM",
-      "attivo": true,
-      "regalo": "regali/sim_guida.pdf",
-      "link": "https://drive.google.com/file/d/11BU5Jro3xyx_jIng8w1G02Rd23EM4yxN/view",
-      "testo": "Eccola! La guida per capire se paghi la tua SIM il giusto: perché la stessa offerta costa meno se arrivi da Iliad, i 3 trucchi del video con come difenderti, le offerte a confronto e cosa fare se ti alzano il prezzo (recesso senza penali e numero che resta tuo): [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
-    },
-    {
-      "post": "64_capsule_moka",
-      "keyword": "CAPSULA",
-      "attivo": true,
-      "regalo": "regali/capsula_guida.pdf",
-      "link": "https://drive.google.com/file/d/1WygY_KmOBRx6yVKnXvez6ZE7GHL1DcoI/view",
-      "testo": "Eccola! La guida per sapere quanto paghi davvero il caffè di casa: il prezzo al chilo di moka e capsule, i 3 trucchi del video con come difenderti, il calcolo da fare su qualunque confezione e quanto spendi in un anno: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
-    },
-    {
-      "post": "65_redbull_monster",
-      "keyword": "LATTINA",
-      "attivo": true,
-      "regalo": "regali/lattina_guida.pdf",
-      "link": "https://drive.google.com/file/d/1X67AS6v8zh3zbj9qKw_T4q2bWEpqJ2Uk/view",
-      "testo": "Eccola! La guida per sapere quanto paghi davvero la tua lattina: il prezzo al litro di Red Bull, Monster e Coca-Cola, i 3 trucchi del video con come difenderti, il calcolo da fare su qualunque bibita e quanto spendi in un anno: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
-    },
-    {
-      "post": "29_spotify_wrapped",
-      "keyword": "WRAPPED",
-      "attivo": true,
-      "regalo": "regali/wrapped_guida.pdf",
-      "link": "https://drive.google.com/file/d/1jRyROJdqY5MjX4qgTdIQETt5AGEFBAdr/view",
-      "testo": "Eccola! La guida per vedere cosa sa Spotify di te: come scaricare i tuoi dati in pochi minuti, cosa trovi nei file e quali impostazioni controllare: [PDF]. Se programmi, con quei file puoi farti il tuo Wrapped da solo."
-    },
-    {
-      "post": "04_mcdonalds_burgerking",
-      "keyword": "BURGER",
-      "attivo": true,
-      "regalo": "regali/burger_guida.pdf",
-      "link": "https://drive.google.com/file/d/1mB-bLAgYGLSyusm_y87gtvAHPnthkEok/view",
-      "testo": "Eccola! La guida per leggere un contratto di franchising prima di firmare: chi paga davvero un fast food, cosa ti deve dare l'azienda per legge 30 giorni prima, il conto della quota tra affitto e royalty e 6 controlli da spuntare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
-    },
-    {
-      "post": "23_revolut",
-      "keyword": "BANCA",
-      "attivo": true,
-      "regalo": "regali/banca_guida.pdf",
-      "link": "https://drive.google.com/file/d/1-a1_nwbMBSIrrd8vqOh4RSEKQqk9506F/view",
-      "testo": "Eccola! La guida al conto \"gratis\": da dove arrivano i soldi di Revolut, quanto costano i piani in un anno, quanto paghi a cambiare valuta nel weekend e 6 domande da farti prima di scegliere: [PDF]. Non è un consiglio finanziario: per il tuo conto fanno fede l'app e i documenti."
-    },
-    {
-      "post": "19_cinema",
-      "keyword": "POPCORN",
-      "attivo": true,
-      "regalo": "regali/popcorn_guida.pdf",
-      "link": "https://drive.google.com/file/d/1QC6IBrAs7cUjSPvyTrN5YGKzsY83qano/view",
-      "testo": "Eccola! La guida al conto della serata al cinema: dove va ogni euro di biglietto e popcorn, il biglietto ridotto d'estate e 6 domande prima di pagare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altri negozi spiegati."
-    },
-    {
-      "post": "11_nike_adidas",
-      "keyword": "SNEAKER",
-      "attivo": true,
-      "regalo": "regali/sneaker_guida.pdf",
-      "link": "https://drive.google.com/file/d/1hPxF7lnjsNpkmYpZoS_uhPdWOzUgBGTV/view",
-      "testo": "Eccola! La guida su dove vanno 100 euro di scarpe: i conti di Nike e Adidas, due regole che ti proteggono e 6 domande prima di comprare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altri marchi a confronto."
-    }
-  ]
+ "_nota": "Keyword dei DM automatici (dm_keyword.py), al posto di ManyChat (mai usato). attivo=false spegne una keyword. [PDF] nel testo diventa il link.",
+ "risposte_pubbliche": [
+  "Fatto, ti ho scritto in DM.",
+  "Te l'ho mandato in DM. Se non lo vedi, guarda tra le richieste di messaggi.",
+  "Controlla i DM: è lì."
+ ],
+ "keyword": [
+  {
+   "post": "20_black_friday",
+   "keyword": "SCONTO",
+   "attivo": true,
+   "regalo": "regali/sconto_checklist.pdf",
+   "link": "https://drive.google.com/file/d/13HuteiJLaxVnh6__k9jXlPjMb2D1zS0d/view",
+   "testo": "Eccola! La checklist per smascherare uno sconto finto: 5 controlli, due minuti prima di pagare: [PDF]. Se hai poco tempo, parti dal controllo 2: lo sconto vero si calcola sul prezzo più basso degli ultimi 30 giorni, non sul prezzo barrato."
+  },
+  {
+   "post": "60_oro_cubo",
+   "keyword": "ORO",
+   "attivo": true,
+   "regalo": "regali/oro_calcolo.pdf",
+   "link": "https://drive.google.com/file/d/1727ydsowxi7V_FstdxQpB0mz1q9F8aYM/view",
+   "testo": "Eccolo! Il calcolo del cubo d'oro, passo per passo, con le fonti e le date: [PDF]. Se vuoi rifarlo tu sono quattro operazioni. Questo è il primo \"Quanto è grande\": se ti è piaciuto, salvalo e dimmi che numero vuoi vedere nel prossimo."
+  },
+  {
+   "post": "39_google_maps",
+   "keyword": "MAPPA",
+   "attivo": true,
+   "regalo": "regali/mappa_scena.pdf",
+   "link": "https://drive.google.com/file/d/1NWnwlSKIRlqpcFutZGeFk9gcUaa2JpLI/view",
+   "testo": "Eccolo! Il codice e il prompt della scena del reel su Google Maps: la città vista dall'alto e la strada che diventa rossa, con il prompt da copiare e il codice spiegato: [PDF]. Se ti è utile, salva il reel: arrivano altri \"3 trucchi\"."
+  },
+  {
+   "post": "18_menu",
+   "keyword": "MENU",
+   "attivo": true,
+   "regalo": "regali/menu_guida.pdf",
+   "link": "https://drive.google.com/file/d/1zo6ag3Qnyq-LB-MqZ8xgQYIdWyS71bBs/view",
+   "testo": "Eccola! La guida per leggere il menù senza farti guidare: i 3 trucchi del video con gli studi e 5 domande da farti prima di ordinare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altri trucchi dei negozi."
+  },
+  {
+   "post": "06_starbucks_bar",
+   "keyword": "CAFFE",
+   "attivo": true,
+   "regalo": "regali/brief/06_Starbucks_vs_bar_italiano_-_3_Trucchi_-_BRIEF.pdf",
+   "link": "https://drive.google.com/file/d/1RGU7rRWoSO27G4mlJf-3lotHKM5aJRqK/view",
+   "testo": "Eccolo! Il brief con cui ho fatto il reel su Starbucks e il bar: copione, scene, voce, musica e fonti, pronto da dare a Claude Code: [PDF]. Se ti è utile, salva il reel: arrivano altri \"3 trucchi\"."
+  },
+  {
+   "post": "21_duolingo",
+   "keyword": "GUFO",
+   "attivo": true,
+   "regalo": "regali/duolingo_guida.pdf",
+   "link": "https://drive.google.com/file/d/1l7iVij1Feh9_0SueL62Sjl5ettiXbksE/view",
+   "testo": "Ecco la guida: [PDF]. Dentro trovi i 3 trucchi del video con le fonti e come usarli a tuo favore, 5 impostazioni da controllare in dieci minuti (a che ora arriva il promemoria, lo Streak Freeze, la data di rinnovo dell'abbonamento) e come si disdice Super: cancellare l'app non basta."
+  },
+  {
+   "post": "44_contactless",
+   "keyword": "NFC",
+   "attivo": true,
+   "regalo": "regali/nfc_scena.pdf",
+   "link": "https://drive.google.com/file/d/1JeMDJBUIvnJE30diFYwuJ0YCPBMYHqKu/view",
+   "testo": "Eccolo! Il codice e il prompt della scena del reel sul contactless: la carta ai raggi X con la bobina, il campo del POS e il chip che si accende, con il prompt da copiare e il codice spiegato: [PDF]. Se ti è utile, salva il reel: arrivano altri \"3 trucchi\"."
+  },
+  {
+   "post": "14_casino",
+   "keyword": "FICHE",
+   "attivo": true,
+   "regalo": "regali/casino_guida.pdf",
+   "link": "https://drive.google.com/file/d/1hnf3sdHqqq-VjmbR_7dnV7gW5mw9wc22/view",
+   "testo": "Ecco la guida: [PDF]. Dentro trovi i 3 trucchi della sala con le fonti, 5 limiti da decidere prima di entrare e i recapiti se il gioco ti sta prendendo la mano: il Telefono Verde dell'Istituto Superiore di Sanità è 800 55 88 22, gratuito e anonimo."
+  },
+  {
+   "post": "49_lego",
+   "keyword": "MATTONCINO",
+   "attivo": true,
+   "regalo": "regali/brief/49_LEGO_-_3_Trucchi_-_BRIEF.pdf",
+   "link": "https://drive.google.com/file/d/1RiWOIDIOAN0zUeOm0BPFt-5TcYQZfzdQ/view",
+   "testo": "Eccolo! Il brief con cui ho fatto il reel su LEGO: idea, copione, beat sheet, voce, musica e fonti: [PDF]. Se ti è utile, salva il reel: nella serie \"L'errore da miliardi\" arrivano altri casi."
+  },
+  {
+   "post": "37_autogrill",
+   "keyword": "PANINO",
+   "attivo": true,
+   "regalo": "regali/brief/37_Il_panino_in_autostrada_-_3_Trucchi_-_BRIEF.pdf",
+   "link": "https://drive.google.com/file/d/1txfD1WL1Z5SAPJe2VZkvzkhwjqGbGKiq/view",
+   "testo": "Eccolo! Il brief PDF del video sul panino in autostrada: copione, inquadrature, musica, fonti e le lezioni di quello che ho cambiato strada facendo: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre storie Made in Italy."
+  },
+  {
+   "post": "42_chatgpt",
+   "keyword": "IA",
+   "attivo": true,
+   "regalo": "regali/ia_scena.pdf",
+   "link": "https://drive.google.com/file/d/17-GvvlIrl15hGjWVolq31yNtoWm94bco/view",
+   "testo": "Eccolo! Il codice e il prompt della scena del reel su ChatGPT: le tre barre che scelgono la parola e la manopola della temperatura, con il prompt da copiare in un'AI che scrive codice e il codice spiegato: [PDF]. Se ti è utile, salva il reel: arrivano altri \"3 trucchi\"."
+  },
+  {
+   "post": "26_palestra",
+   "keyword": "PALESTRA",
+   "attivo": true,
+   "regalo": "regali/palestra_guida.pdf",
+   "link": "https://drive.google.com/file/d/1ofSIxJT_nMrjGPW6XmQI01rWZRmsnJOv/view",
+   "testo": "Ecco la guida: [PDF]. Dentro trovi il conto da fare prima dell'annuale (quota al mese diviso le volte che ci vai davvero), i 3 trucchi con le fonti, 6 domande da fare alla reception e cosa dice la legge sul rinnovo automatico: dal 31 dicembre 2023 devono avvisarti 30 giorni prima della scadenza."
+  },
+  {
+   "post": "61_playstation_nintendo",
+   "keyword": "CONSOLE",
+   "attivo": true,
+   "regalo": "regali/console_guida.pdf",
+   "link": "https://drive.google.com/file/d/1QZWj5oLPzqXvyIOV8Cs9PFjgEwvgdNaM/view",
+   "testo": "Eccola! La guida per spendere meno per giocare: dove stanno davvero i soldi, i 3 trucchi del video con come difenderti, 6 controlli prima di comprare e le regole su rimborsi e limiti di spesa: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
+  },
+  {
+   "post": "62_spotify_apple_music",
+   "keyword": "PLAYLIST",
+   "attivo": true,
+   "regalo": "regali/playlist_guida.pdf",
+   "link": "https://drive.google.com/file/d/1Y_9PLoxEEH2TySSdb1KwSablZYYyQb59/view",
+   "testo": "Eccola! La guida per pagare meno la musica: dove vanno davvero i tuoi 11,99 euro, i 3 trucchi del video con come difenderti, i prezzi di Spotify e Apple Music a confronto (anche a testa) e come si disdice senza sorprese: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
+  },
+  {
+   "post": "63_iliad_operatori",
+   "keyword": "SIM",
+   "attivo": true,
+   "regalo": "regali/sim_guida.pdf",
+   "link": "https://drive.google.com/file/d/11BU5Jro3xyx_jIng8w1G02Rd23EM4yxN/view",
+   "testo": "Eccola! La guida per capire se paghi la tua SIM il giusto: perché la stessa offerta costa meno se arrivi da Iliad, i 3 trucchi del video con come difenderti, le offerte a confronto e cosa fare se ti alzano il prezzo (recesso senza penali e numero che resta tuo): [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
+  },
+  {
+   "post": "64_capsule_moka",
+   "keyword": "CAPSULA",
+   "attivo": true,
+   "regalo": "regali/capsula_guida.pdf",
+   "link": "https://drive.google.com/file/d/1WygY_KmOBRx6yVKnXvez6ZE7GHL1DcoI/view",
+   "testo": "Eccola! La guida per sapere quanto paghi davvero il caffè di casa: il prezzo al chilo di moka e capsule, i 3 trucchi del video con come difenderti, il calcolo da fare su qualunque confezione e quanto spendi in un anno: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
+  },
+  {
+   "post": "65_redbull_monster",
+   "keyword": "LATTINA",
+   "attivo": true,
+   "regalo": "regali/lattina_guida.pdf",
+   "link": "https://drive.google.com/file/d/1X67AS6v8zh3zbj9qKw_T4q2bWEpqJ2Uk/view",
+   "testo": "Eccola! La guida per sapere quanto paghi davvero la tua lattina: il prezzo al litro di Red Bull, Monster e Coca-Cola, i 3 trucchi del video con come difenderti, il calcolo da fare su qualunque bibita e quanto spendi in un anno: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
+  },
+  {
+   "post": "29_spotify_wrapped",
+   "keyword": "WRAPPED",
+   "attivo": true,
+   "regalo": "regali/wrapped_guida.pdf",
+   "link": "https://drive.google.com/file/d/1jRyROJdqY5MjX4qgTdIQETt5AGEFBAdr/view",
+   "testo": "Eccola! La guida per vedere cosa sa Spotify di te: come scaricare i tuoi dati in pochi minuti, cosa trovi nei file e quali impostazioni controllare: [PDF]. Se programmi, con quei file puoi farti il tuo Wrapped da solo."
+  },
+  {
+   "post": "04_mcdonalds_burgerking",
+   "keyword": "BURGER",
+   "attivo": true,
+   "regalo": "regali/burger_guida.pdf",
+   "link": "https://drive.google.com/file/d/1mB-bLAgYGLSyusm_y87gtvAHPnthkEok/view",
+   "testo": "Eccola! La guida per leggere un contratto di franchising prima di firmare: chi paga davvero un fast food, cosa ti deve dare l'azienda per legge 30 giorni prima, il conto della quota tra affitto e royalty e 6 controlli da spuntare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre marche a confronto."
+  },
+  {
+   "post": "23_revolut",
+   "keyword": "BANCA",
+   "attivo": true,
+   "regalo": "regali/banca_guida.pdf",
+   "link": "https://drive.google.com/file/d/1-a1_nwbMBSIrrd8vqOh4RSEKQqk9506F/view",
+   "testo": "Eccola! La guida al conto \"gratis\": da dove arrivano i soldi di Revolut, quanto costano i piani in un anno, quanto paghi a cambiare valuta nel weekend e 6 domande da farti prima di scegliere: [PDF]. Non è un consiglio finanziario: per il tuo conto fanno fede l'app e i documenti."
+  },
+  {
+   "post": "19_cinema",
+   "keyword": "POPCORN",
+   "attivo": true,
+   "regalo": "regali/popcorn_guida.pdf",
+   "link": "https://drive.google.com/file/d/1QC6IBrAs7cUjSPvyTrN5YGKzsY83qano/view",
+   "testo": "Eccola! La guida al conto della serata al cinema: dove va ogni euro di biglietto e popcorn, il biglietto ridotto d'estate e 6 domande prima di pagare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altri negozi spiegati."
+  },
+  {
+   "post": "11_nike_adidas",
+   "keyword": "SNEAKER",
+   "attivo": true,
+   "regalo": "regali/sneaker_guida.pdf",
+   "link": "https://drive.google.com/file/d/1hPxF7lnjsNpkmYpZoS_uhPdWOzUgBGTV/view",
+   "testo": "Eccola! La guida su dove vanno 100 euro di scarpe: i conti di Nike e Adidas, due regole che ti proteggono e 6 domande prima di comprare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altri marchi a confronto."
+  },
+  {
+   "post": "22_vinted",
+   "keyword": "ARMADIO",
+   "attivo": true,
+   "regalo": "regali/armadio_guida.pdf",
+   "link": "https://drive.google.com/file/d/1lS5-iQvNeYu2Q9r7cKJn9WY7ZLIlLeeG/view",
+   "testo": "Eccola! La guida su quanto paghi davvero l'usato su Vinted: il peso della commissione prezzo per prezzo e 6 controlli prima di comprare: [PDF]. Se ti è utile, salva il reel: nella serie arrivano altre app gratis spiegate."
+  }
+ ]
 }
