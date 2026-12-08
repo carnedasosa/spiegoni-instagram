@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-08T00:00:45Z",
+  "letto_il": "2026-12-08T10:50:39Z",
   "account": {
     "username": "glispiegoni",
-    "follower": 54,
+    "follower": 56,
     "seguiti": 5,
     "post": 27
   },
@@ -14,13 +14,13 @@
       "permalink": "https://www.instagram.com/reel/Dgpyz9bxlyt/",
       "pubblicato_il": "2026-12-07T15:52:55+0000",
       "tipo": "REELS",
-      "like": 5,
+      "like": 16,
       "commenti": 0,
-      "copertura": 391,
-      "visualizzazioni": 426,
-      "salvataggi": 0,
-      "condivisioni": 0,
-      "interazioni": 5
+      "copertura": 1085,
+      "visualizzazioni": 1186,
+      "salvataggi": 2,
+      "condivisioni": 1,
+      "interazioni": 19
     },
     {
       "media_id": "18500217265129462",
@@ -30,7 +30,7 @@
       "like": 21,
       "commenti": 0,
       "copertura": 1339,
-      "visualizzazioni": 1508,
+      "visualizzazioni": 1509,
       "salvataggi": 8,
       "condivisioni": 3,
       "interazioni": 32
@@ -121,7 +121,7 @@
       "like": 18,
       "commenti": 0,
       "copertura": 1456,
-      "visualizzazioni": 1616,
+      "visualizzazioni": 1617,
       "salvataggi": 5,
       "condivisioni": 14,
       "interazioni": 37
@@ -277,7 +277,7 @@
       "like": 34,
       "commenti": 0,
       "copertura": 1779,
-      "visualizzazioni": 1977,
+      "visualizzazioni": 1978,
       "salvataggi": 6,
       "condivisioni": 7,
       "interazioni": 47
