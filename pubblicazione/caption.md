@@ -36,6 +36,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | venerdì 11 dicembre 2026 16:00 | 17_duty_free | Il negozio ti sta manipolando | pubblicato |
 | sabato 12 dicembre 2026 16:00 | 08_ferrari_lamborghini | Brand contro brand | in calendario |
 | domenica 13 dicembre 2026 16:00 | 25_google | Se è gratis, chi paga? | in calendario |
+| lunedì 14 dicembre 2026 16:00 | 12_costco | Brand contro brand | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -599,6 +600,24 @@ Numeri dal bilancio 2025 di Alphabet (Form 10-K), in euro al cambio medio BCE 20
 Video fatto tutto in codice, senza loghi, non affiliato a Google o Alphabet.
 
 #google #googleads #marketing
+
+## 12_costco (lunedì 14 dicembre 2026, 16:00)
+
+Commenta TESSERA e ti mando la guida: quando una tessera a pagamento come quella di Costco ti conviene davvero.
+
+Costco ti fa pagare per entrare. In Spagna la tessera Gold Star costa 36,30 euro all'anno, IVA compresa (costco.es, 11 dicembre 2026).
+
+Nell'ultimo anno fiscale, da settembre 2025 ad agosto 2026, Costco ha venduto merce per 255,4 miliardi di euro. Le tessere hanno portato 5,1 miliardi.
+
+Su 100 euro di spesa, la merce a Costco costa circa 89. E sul suo sito Costco chiama "caccia al tesoro" i prodotti unici disponibili per poco tempo.
+
+Il conto finale? Togli dalle vendite la merce e tutte le spese di gestione: restano circa 5 miliardi. Le tessere, da sole, ne portano 5,1. È un conto nostro sul bilancio, ma dice dove sta il guadagno.
+
+Numeri dai risultati dell'anno fiscale 2026 di Costco, in euro al cambio medio BCE del periodo. In Italia Costco non ha magazzini.
+
+Video fatto tutto in codice, senza loghi, non affiliato a Costco.
+
+#costco #spesa #risparmio
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
