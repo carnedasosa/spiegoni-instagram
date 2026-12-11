@@ -35,6 +35,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | giovedì 10 dicembre 2026 16:00 | 22_vinted | Se è gratis, chi paga? | pubblicato |
 | venerdì 11 dicembre 2026 16:00 | 17_duty_free | Il negozio ti sta manipolando | pubblicato |
 | sabato 12 dicembre 2026 16:00 | 08_ferrari_lamborghini | Brand contro brand | in calendario |
+| domenica 13 dicembre 2026 16:00 | 25_google | Se è gratis, chi paga? | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -580,6 +581,24 @@ Numeri dai comunicati dei risultati 2025 di Ferrari (10 febbraio 2026) e di Auto
 Video fatto tutto in codice, senza loghi, non affiliato a Ferrari o Automobili Lamborghini.
 
 #ferrari #lamborghini #marketing
+
+## 25_google (domenica 13 dicembre 2026, 16:00)
+
+Commenta RICERCA e ti mando la guida: come riconoscere gli annunci su Google e 6 controlli prima di cliccare.
+
+Cercare su Google è gratis. Eppure, ogni volta che cerchi, parte un'asta: sono parole di Google, che la chiama "un'asta velocissima".
+
+Nel 2025 la pubblicità sulla ricerca e sugli altri servizi di Google, come Gmail e Maps, ha incassato quasi 199 miliardi di euro.
+
+Le aziende fanno offerte sulle parole che scrivi. Per scegliere gli annunci Google guarda anche dove sei, che dispositivo usi e a che ora cerchi. E chi fa pubblicità dice quanto è disposto a pagare per ogni clic: nel 2025 i clic pagati sono saliti del 6%, il prezzo medio di un clic del 7%.
+
+Il conto finale? Su 100 euro incassati da Alphabet, il gruppo di Google, 56 vengono da lì. Tu cerchi gratis: paga chi vuole il tuo clic.
+
+Numeri dal bilancio 2025 di Alphabet (Form 10-K), in euro al cambio medio BCE 2025; il funzionamento dell'asta dalle pagine di aiuto di Google Ads.
+
+Video fatto tutto in codice, senza loghi, non affiliato a Google o Alphabet.
+
+#google #googleads #marketing
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
