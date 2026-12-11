@@ -28,12 +28,13 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | lunedì 30 novembre 2026 16:00 | 37_autogrill | Made in Italy | pubblicato |
 | martedì 1 dicembre 2026 16:00 | 42_chatgpt | Tecnologia spiegata in 3D | pubblicato |
 | sabato 5 dicembre 2026 16:00 | 29_spotify_wrapped | Se è gratis, chi paga? | pubblicato |
-| domenica 6 dicembre 2026 16:00 | 04_mcdonalds_burgerking | Brand contro brand | in calendario |
-| lunedì 7 dicembre 2026 16:00 | 23_revolut | Se è gratis, chi paga? | in calendario |
-| martedì 8 dicembre 2026 16:00 | 19_cinema | Il negozio ti sta manipolando | in calendario |
-| mercoledì 9 dicembre 2026 16:00 | 11_nike_adidas | Brand contro brand | in calendario |
-| giovedì 10 dicembre 2026 16:00 | 22_vinted | Se è gratis, chi paga? | in calendario |
-| venerdì 11 dicembre 2026 16:00 | 17_duty_free | Il negozio ti sta manipolando | in calendario |
+| domenica 6 dicembre 2026 16:00 | 04_mcdonalds_burgerking | Brand contro brand | pubblicato |
+| lunedì 7 dicembre 2026 16:00 | 23_revolut | Se è gratis, chi paga? | pubblicato |
+| martedì 8 dicembre 2026 16:00 | 19_cinema | Il negozio ti sta manipolando | pubblicato |
+| mercoledì 9 dicembre 2026 16:00 | 11_nike_adidas | Brand contro brand | pubblicato |
+| giovedì 10 dicembre 2026 16:00 | 22_vinted | Se è gratis, chi paga? | pubblicato |
+| venerdì 11 dicembre 2026 16:00 | 17_duty_free | Il negozio ti sta manipolando | pubblicato |
+| sabato 12 dicembre 2026 16:00 | 08_ferrari_lamborghini | Brand contro brand | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -561,6 +562,24 @@ Sono medie di tutto il gruppo, bar e autostrade compresi, dal bilancio 2025. E l
 Video fatto tutto in codice, senza loghi, non affiliato ad Avolta né agli aeroporti.
 
 #dutyfree #aeroporto #viaggi
+
+## 08_ferrari_lamborghini (sabato 12 dicembre 2026, 16:00)
+
+Commenta ROSSO e ti mando la guida: come leggere i conti di un'azienda in 6 numeri, con Ferrari e Lamborghini come esempio.
+
+Nel 2025 Ferrari ha consegnato meno auto dell'anno prima: 13.640, 112 in meno. Eppure il suo utile operativo è salito del 12%.
+
+Lamborghini ne ha consegnate 10.747, il suo record. Ma Ferrari ha incassato 7,1 miliardi di euro, Lamborghini 3,2.
+
+La coda: Ferrari scrive che i suoi ordini arrivano fin verso la fine del 2027. Su misura: da Lamborghini 94 auto consegnate su 100 avevano almeno una personalizzazione. La pista: sponsor, Formula 1 e marchio hanno portato a Ferrari 820 milioni di euro.
+
+Il conto finale? Su 100 euro incassati, a Ferrari restano circa 30 euro di utile operativo, a Lamborghini 24. Prima di interessi e imposte, non è l'utile netto.
+
+Numeri dai comunicati dei risultati 2025 di Ferrari (10 febbraio 2026) e di Automobili Lamborghini (19 marzo 2026), già in euro.
+
+Video fatto tutto in codice, senza loghi, non affiliato a Ferrari o Automobili Lamborghini.
+
+#ferrari #lamborghini #marketing
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
