@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-10T15:51:00Z",
+  "letto_il": "2026-12-11T04:20:03Z",
   "account": {
     "username": "glispiegoni",
-    "follower": 57,
+    "follower": 58,
     "seguiti": 5,
     "post": 30
   },
@@ -14,13 +14,13 @@
       "permalink": "https://www.instagram.com/reel/Dgxdl1cp_9B/",
       "pubblicato_il": "2026-12-10T15:21:09+0000",
       "tipo": "REELS",
-      "like": 0,
+      "like": 14,
       "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 41,
-      "salvataggi": 0,
-      "condivisioni": 0,
-      "interazioni": 0
+      "copertura": 813,
+      "visualizzazioni": 959,
+      "salvataggi": 2,
+      "condivisioni": 1,
+      "interazioni": 17
     },
     {
       "media_id": "18103513205653503",
@@ -69,7 +69,7 @@
       "like": 21,
       "commenti": 0,
       "copertura": 1345,
-      "visualizzazioni": 1518,
+      "visualizzazioni": 1519,
       "salvataggi": 8,
       "condivisioni": 3,
       "interazioni": 32
@@ -133,8 +133,8 @@
       "tipo": "REELS",
       "like": 64,
       "commenti": 2,
-      "copertura": 2630,
-      "visualizzazioni": 2892,
+      "copertura": 2631,
+      "visualizzazioni": 2894,
       "salvataggi": 5,
       "condivisioni": 9,
       "interazioni": 81
@@ -209,13 +209,13 @@
       "permalink": "https://www.instagram.com/reel/DfzqiuVnIrZ/",
       "pubblicato_il": "2026-11-16T15:21:45+0000",
       "tipo": "REELS",
-      "like": 27,
+      "like": 28,
       "commenti": 2,
-      "copertura": 1063,
-      "visualizzazioni": 1200,
+      "copertura": 1064,
+      "visualizzazioni": 1203,
       "salvataggi": 0,
       "condivisioni": 1,
-      "interazioni": 30
+      "interazioni": 31
     },
     {
       "media_id": "18128052259908825",
@@ -248,13 +248,13 @@
       "permalink": "https://www.instagram.com/reel/Dfr_jQlDMlS/",
       "pubblicato_il": "2026-11-13T15:51:23+0000",
       "tipo": "REELS",
-      "like": 26,
+      "like": 27,
       "commenti": 13,
       "copertura": 1434,
-      "visualizzazioni": 1647,
+      "visualizzazioni": 1648,
       "salvataggi": 12,
       "condivisioni": 11,
-      "interazioni": 62
+      "interazioni": 63
     },
     {
       "media_id": "18171080002482893",
