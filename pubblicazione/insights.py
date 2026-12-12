@@ -48,6 +48,12 @@ METRICHE = {
     "shares": "condivisioni",
     "total_interactions": "interazioni",
 }
+# Solo per i reel (stessa pagina della documentazione, v27.0). Il tempo è in millisecondi,
+# l'abbandono è la percentuale di viste lasciate entro i primi 3 secondi.
+METRICHE_REEL = {
+    "ig_reels_avg_watch_time": "tempo_medio_ms",
+    "reels_skip_rate": "abbandono_3s",
+}
 # Errori di permesso: il token vale, ma non può leggere gli insights.
 CODICI_PERMESSO = {10, 200, 3}
 
@@ -124,6 +130,25 @@ def leggi_post(user_id):
     return out
 
 
+def aggiungi_metriche_reel(p):
+    """Tempo medio di visione e abbandoni nei primi 3 secondi, solo per i reel.
+
+    Chiamata a parte: due di queste metriche Meta le segna "in development", e se una
+    non risponde le metriche di base devono restare. Un errore qui (tranne il 190) si ignora.
+    """
+    try:
+        dati = chiedi(f"{p['media_id']}/insights", metric=",".join(METRICHE_REEL))
+    except ErroreApi as e:
+        if e.codice == 190:
+            raise
+        return
+    for voce in dati.get("data", []):
+        nome = METRICHE_REEL.get(voce.get("name"))
+        valori = voce.get("values") or [{}]
+        if nome:
+            p[nome] = valori[0].get("value")
+
+
 def aggiungi_insights(post):
     """Aggiunge le metriche a ogni post. Ritorna lo stato da scrivere nel file."""
     letti, saltati = 0, 0
@@ -148,6 +173,8 @@ def aggiungi_insights(post):
             valori = voce.get("values") or [{}]
             if nome:
                 p[nome] = valori[0].get("value")
+        if p.get("tipo") == "REELS":
+            aggiungi_metriche_reel(p)
         letti += 1
     return "ok" if saltati == 0 else f"ok, {saltati} post senza insights"
 
