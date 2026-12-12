@@ -1,26 +1,39 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-12T11:29:16Z",
+  "letto_il": "2026-12-12T15:22:49Z",
   "account": {
     "username": "glispiegoni",
-    "follower": 59,
+    "follower": 58,
     "seguiti": 6,
-    "post": 31
+    "post": 32
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "18120843671113364",
+      "permalink": "https://www.instagram.com/reel/Dg2nTR2zpQ_/",
+      "pubblicato_il": "2026-12-12T15:22:28+0000",
+      "tipo": "REELS",
+      "like": 0,
+      "commenti": 0,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 0
+    },
     {
       "media_id": "18662868853063394",
       "permalink": "https://www.instagram.com/reel/Dg0CYgvI2rM/",
       "pubblicato_il": "2026-12-11T15:21:15+0000",
       "tipo": "REELS",
-      "like": 3,
+      "like": 5,
       "commenti": 0,
-      "copertura": 553,
-      "visualizzazioni": 602,
+      "copertura": 641,
+      "visualizzazioni": 706,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 3
+      "interazioni": 5
     },
     {
       "media_id": "17921580282532151",
@@ -68,8 +81,8 @@
       "tipo": "REELS",
       "like": 16,
       "commenti": 0,
-      "copertura": 1126,
-      "visualizzazioni": 1229,
+      "copertura": 1127,
+      "visualizzazioni": 1230,
       "salvataggi": 3,
       "condivisioni": 2,
       "interazioni": 21
@@ -82,7 +95,7 @@
       "like": 21,
       "commenti": 0,
       "copertura": 1345,
-      "visualizzazioni": 1519,
+      "visualizzazioni": 1520,
       "salvataggi": 8,
       "condivisioni": 3,
       "interazioni": 32
@@ -134,7 +147,7 @@
       "like": 46,
       "commenti": 0,
       "copertura": 1628,
-      "visualizzazioni": 1817,
+      "visualizzazioni": 1818,
       "salvataggi": 6,
       "condivisioni": 1,
       "interazioni": 55
@@ -147,7 +160,7 @@
       "like": 64,
       "commenti": 2,
       "copertura": 2632,
-      "visualizzazioni": 2895,
+      "visualizzazioni": 2896,
       "salvataggi": 5,
       "condivisioni": 9,
       "interazioni": 81
