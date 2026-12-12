@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-12T15:51:16Z",
+  "letto_il": "2026-12-12T18:53:57Z",
   "account": {
     "username": "glispiegoni",
     "follower": 58,
@@ -14,26 +14,30 @@
       "permalink": "https://www.instagram.com/reel/Dg2nTR2zpQ_/",
       "pubblicato_il": "2026-12-12T15:22:28+0000",
       "tipo": "REELS",
-      "like": 0,
+      "like": 30,
       "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 65,
-      "salvataggi": 0,
+      "copertura": 747,
+      "visualizzazioni": 1007,
+      "salvataggi": 2,
       "condivisioni": 0,
-      "interazioni": 0
+      "interazioni": 32,
+      "tempo_medio_ms": 17929,
+      "abbandono_3s": 33.1
     },
     {
       "media_id": "18662868853063394",
       "permalink": "https://www.instagram.com/reel/Dg0CYgvI2rM/",
       "pubblicato_il": "2026-12-11T15:21:15+0000",
       "tipo": "REELS",
-      "like": 5,
+      "like": 6,
       "commenti": 0,
-      "copertura": 652,
-      "visualizzazioni": 706,
+      "copertura": 655,
+      "visualizzazioni": 709,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 5
+      "interazioni": 6,
+      "tempo_medio_ms": 15009,
+      "abbandono_3s": 48.6
     },
     {
       "media_id": "17921580282532151",
@@ -42,11 +46,13 @@
       "tipo": "REELS",
       "like": 18,
       "commenti": 0,
-      "copertura": 1073,
-      "visualizzazioni": 1224,
+      "copertura": 1074,
+      "visualizzazioni": 1225,
       "salvataggi": 2,
       "condivisioni": 1,
-      "interazioni": 21
+      "interazioni": 21,
+      "tempo_medio_ms": 16273,
+      "abbandono_3s": 46.7
     },
     {
       "media_id": "18103513205653503",
@@ -55,11 +61,13 @@
       "tipo": "REELS",
       "like": 2,
       "commenti": 0,
-      "copertura": 142,
-      "visualizzazioni": 155,
+      "copertura": 143,
+      "visualizzazioni": 156,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 2
+      "interazioni": 2,
+      "tempo_medio_ms": 8553,
+      "abbandono_3s": 62
     },
     {
       "media_id": "18395777197226304",
@@ -69,10 +77,12 @@
       "like": 12,
       "commenti": 0,
       "copertura": 1088,
-      "visualizzazioni": 1272,
+      "visualizzazioni": 1273,
       "salvataggi": 1,
       "condivisioni": 4,
-      "interazioni": 17
+      "interazioni": 17,
+      "tempo_medio_ms": 16432,
+      "abbandono_3s": 45.1
     },
     {
       "media_id": "17878921974692073",
@@ -81,11 +91,13 @@
       "tipo": "REELS",
       "like": 16,
       "commenti": 0,
-      "copertura": 1127,
-      "visualizzazioni": 1230,
+      "copertura": 1129,
+      "visualizzazioni": 1231,
       "salvataggi": 3,
       "condivisioni": 2,
-      "interazioni": 21
+      "interazioni": 21,
+      "tempo_medio_ms": 17159,
+      "abbandono_3s": 47.8
     },
     {
       "media_id": "18500217265129462",
@@ -94,11 +106,13 @@
       "tipo": "REELS",
       "like": 21,
       "commenti": 0,
-      "copertura": 1345,
-      "visualizzazioni": 1520,
+      "copertura": 1347,
+      "visualizzazioni": 1521,
       "salvataggi": 8,
       "condivisioni": 3,
-      "interazioni": 32
+      "interazioni": 32,
+      "tempo_medio_ms": 20892,
+      "abbandono_3s": 37.4
     },
     {
       "media_id": "18113363039309407",
@@ -107,11 +121,13 @@
       "tipo": "REELS",
       "like": 12,
       "commenti": 0,
-      "copertura": 398,
-      "visualizzazioni": 459,
+      "copertura": 399,
+      "visualizzazioni": 460,
       "salvataggi": 3,
       "condivisioni": 0,
-      "interazioni": 15
+      "interazioni": 15,
+      "tempo_medio_ms": 26400,
+      "abbandono_3s": 52.1
     },
     {
       "media_id": "18118346795468567",
@@ -120,11 +136,13 @@
       "tipo": "REELS",
       "like": 1,
       "commenti": 0,
-      "copertura": 329,
-      "visualizzazioni": 339,
+      "copertura": 330,
+      "visualizzazioni": 340,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 1
+      "interazioni": 1,
+      "tempo_medio_ms": 10063,
+      "abbandono_3s": 35.3
     },
     {
       "media_id": "18002432099993504",
@@ -133,11 +151,13 @@
       "tipo": "REELS",
       "like": 22,
       "commenti": 0,
-      "copertura": 1243,
-      "visualizzazioni": 1370,
+      "copertura": 1244,
+      "visualizzazioni": 1371,
       "salvataggi": 1,
       "condivisioni": 0,
-      "interazioni": 23
+      "interazioni": 23,
+      "tempo_medio_ms": 21743,
+      "abbandono_3s": 26.5
     },
     {
       "media_id": "18078087554756209",
@@ -146,11 +166,13 @@
       "tipo": "REELS",
       "like": 46,
       "commenti": 0,
-      "copertura": 1628,
-      "visualizzazioni": 1818,
+      "copertura": 1632,
+      "visualizzazioni": 1820,
       "salvataggi": 6,
       "condivisioni": 1,
-      "interazioni": 55
+      "interazioni": 55,
+      "tempo_medio_ms": 21700,
+      "abbandono_3s": 34.4
     },
     {
       "media_id": "18457675432120266",
@@ -159,11 +181,13 @@
       "tipo": "REELS",
       "like": 64,
       "commenti": 2,
-      "copertura": 2633,
-      "visualizzazioni": 2896,
+      "copertura": 2634,
+      "visualizzazioni": 2897,
       "salvataggi": 5,
       "condivisioni": 9,
-      "interazioni": 81
+      "interazioni": 81,
+      "tempo_medio_ms": 17221,
+      "abbandono_3s": 42.4
     },
     {
       "media_id": "18121384658022151",
@@ -176,7 +200,9 @@
       "visualizzazioni": 1833,
       "salvataggi": 5,
       "condivisioni": 3,
-      "interazioni": 53
+      "interazioni": 53,
+      "tempo_medio_ms": 20813,
+      "abbandono_3s": 38.9
     },
     {
       "media_id": "17897802378437021",
@@ -189,7 +215,9 @@
       "visualizzazioni": 1617,
       "salvataggi": 5,
       "condivisioni": 14,
-      "interazioni": 37
+      "interazioni": 37,
+      "tempo_medio_ms": 12534,
+      "abbandono_3s": 60.7
     },
     {
       "media_id": "18139479650497056",
@@ -202,7 +230,9 @@
       "visualizzazioni": 1511,
       "salvataggi": 6,
       "condivisioni": 3,
-      "interazioni": 42
+      "interazioni": 42,
+      "tempo_medio_ms": 18824,
+      "abbandono_3s": 54.9
     },
     {
       "media_id": "18102991010427005",
@@ -215,7 +245,9 @@
       "visualizzazioni": 1553,
       "salvataggi": 2,
       "condivisioni": 2,
-      "interazioni": 35
+      "interazioni": 35,
+      "tempo_medio_ms": 21293,
+      "abbandono_3s": 45.4
     },
     {
       "media_id": "18136382242776736",
@@ -228,7 +260,9 @@
       "visualizzazioni": 1605,
       "salvataggi": 3,
       "condivisioni": 1,
-      "interazioni": 41
+      "interazioni": 41,
+      "tempo_medio_ms": 20815,
+      "abbandono_3s": 35.3
     },
     {
       "media_id": "18135225907685881",
@@ -241,7 +275,9 @@
       "visualizzazioni": 1203,
       "salvataggi": 0,
       "condivisioni": 1,
-      "interazioni": 31
+      "interazioni": 31,
+      "tempo_medio_ms": 13910,
+      "abbandono_3s": 50.6
     },
     {
       "media_id": "18128052259908825",
@@ -254,7 +290,9 @@
       "visualizzazioni": 197,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 7
+      "interazioni": 7,
+      "tempo_medio_ms": 4788,
+      "abbandono_3s": 76.5
     },
     {
       "media_id": "17905059273603784",
@@ -267,7 +305,9 @@
       "visualizzazioni": 1200,
       "salvataggi": 1,
       "condivisioni": 0,
-      "interazioni": 38
+      "interazioni": 38,
+      "tempo_medio_ms": 18898,
+      "abbandono_3s": 43.4
     },
     {
       "media_id": "18022765856954744",
@@ -280,7 +320,9 @@
       "visualizzazioni": 1648,
       "salvataggi": 12,
       "condivisioni": 11,
-      "interazioni": 63
+      "interazioni": 63,
+      "tempo_medio_ms": 15615,
+      "abbandono_3s": 49.8
     },
     {
       "media_id": "18171080002482893",
@@ -293,7 +335,9 @@
       "visualizzazioni": 1246,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 20
+      "interazioni": 20,
+      "tempo_medio_ms": 20207,
+      "abbandono_3s": 32.7
     },
     {
       "media_id": "17874529446647887",
@@ -306,7 +350,9 @@
       "visualizzazioni": 1797,
       "salvataggi": 2,
       "condivisioni": 1,
-      "interazioni": 35
+      "interazioni": 35,
+      "tempo_medio_ms": 21639,
+      "abbandono_3s": 33.5
     },
     {
       "media_id": "18115672657876209",
@@ -319,7 +365,9 @@
       "visualizzazioni": 2001,
       "salvataggi": 8,
       "condivisioni": 2,
-      "interazioni": 61
+      "interazioni": 61,
+      "tempo_medio_ms": 17822,
+      "abbandono_3s": 46.3
     },
     {
       "media_id": "18110465576252679",
@@ -332,7 +380,9 @@
       "visualizzazioni": 1790,
       "salvataggi": 2,
       "condivisioni": 1,
-      "interazioni": 58
+      "interazioni": 58,
+      "tempo_medio_ms": 19549,
+      "abbandono_3s": 37.5
     },
     {
       "media_id": "17876187417596886",
@@ -345,7 +395,9 @@
       "visualizzazioni": 1980,
       "salvataggi": 6,
       "condivisioni": 7,
-      "interazioni": 47
+      "interazioni": 47,
+      "tempo_medio_ms": 14287,
+      "abbandono_3s": 56.1
     },
     {
       "media_id": "18453237256135274",
@@ -358,7 +410,9 @@
       "visualizzazioni": 28,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 5
+      "interazioni": 5,
+      "tempo_medio_ms": 17442,
+      "abbandono_3s": 47.4
     },
     {
       "media_id": "18656147800045298",
@@ -371,7 +425,9 @@
       "visualizzazioni": 1211,
       "salvataggi": 1,
       "condivisioni": 1,
-      "interazioni": 12
+      "interazioni": 12,
+      "tempo_medio_ms": 14211,
+      "abbandono_3s": 53.4
     },
     {
       "media_id": "18019229726956678",
@@ -384,7 +440,9 @@
       "visualizzazioni": 5514,
       "salvataggi": 20,
       "condivisioni": 39,
-      "interazioni": 162
+      "interazioni": 162,
+      "tempo_medio_ms": 22492,
+      "abbandono_3s": 37.1
     },
     {
       "media_id": "18136467208778961",
@@ -397,7 +455,9 @@
       "visualizzazioni": 1610,
       "salvataggi": 5,
       "condivisioni": 4,
-      "interazioni": 46
+      "interazioni": 46,
+      "tempo_medio_ms": 18401,
+      "abbandono_3s": 41.7
     },
     {
       "media_id": "18100510472090175",
@@ -410,7 +470,9 @@
       "visualizzazioni": 1840,
       "salvataggi": 3,
       "condivisioni": 7,
-      "interazioni": 50
+      "interazioni": 50,
+      "tempo_medio_ms": 25295,
+      "abbandono_3s": 28.4
     },
     {
       "media_id": "17996218896111438",
@@ -423,7 +485,9 @@
       "visualizzazioni": 1537,
       "salvataggi": 5,
       "condivisioni": 5,
-      "interazioni": 55
+      "interazioni": 55,
+      "tempo_medio_ms": 16851,
+      "abbandono_3s": 44.5
     }
   ],
   "errore": null
