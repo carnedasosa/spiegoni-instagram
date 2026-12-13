@@ -34,9 +34,10 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | mercoledì 9 dicembre 2026 16:00 | 11_nike_adidas | Brand contro brand | pubblicato |
 | giovedì 10 dicembre 2026 16:00 | 22_vinted | Se è gratis, chi paga? | pubblicato |
 | venerdì 11 dicembre 2026 16:00 | 17_duty_free | Il negozio ti sta manipolando | pubblicato |
-| sabato 12 dicembre 2026 16:00 | 08_ferrari_lamborghini | Brand contro brand | in calendario |
-| domenica 13 dicembre 2026 16:00 | 25_google | Se è gratis, chi paga? | in calendario |
+| sabato 12 dicembre 2026 16:00 | 08_ferrari_lamborghini | Brand contro brand | pubblicato |
+| domenica 13 dicembre 2026 16:00 | 25_google | Se è gratis, chi paga? | pubblicato |
 | lunedì 14 dicembre 2026 16:00 | 12_costco | Brand contro brand | in calendario |
+| martedì 15 dicembre 2026 16:00 | 43_aerei_curve | Tecnologia spiegata in 3D | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -618,6 +619,20 @@ Numeri dai risultati dell'anno fiscale 2026 di Costco, in euro al cambio medio B
 Video fatto tutto in codice, senza loghi, non affiliato a Costco.
 
 #costco #spesa #risparmio
+
+## 43_aerei_curve (martedì 15 dicembre 2026, 16:00)
+
+Perché il volo da Roma a Los Angeles passa sopra la Groenlandia, se sulla mappa è tutta fuori strada?
+
+Sulla mappa la riga dritta passa molto più a sud. Ma la mappa che usiamo tutti, quella di Mercatore, vicino ai poli stira tutto: la Groenlandia sembra grande come l'Africa e invece è 14 volte più piccola.
+
+Prendi un mappamondo e tendi un filo tra Roma e Los Angeles. Il filo sale verso nord e passa sopra la punta della Groenlandia. È la strada più corta: circa 10.200 km, contro gli 11.500 della riga dritta. Quasi 1.300 km in meno.
+
+Poi vento e meteo spostano un po' la rotta, ma la base resta quella. Si chiama rotta ortodromica.
+
+Le distanze le ho calcolate sulle coordinate degli aeroporti di Fiumicino e Los Angeles. Il video è fatto tutto in codice.
+
+#aerei #geografia #curiosità
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
