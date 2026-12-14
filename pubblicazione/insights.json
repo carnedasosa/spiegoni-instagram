@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-13T15:52:03Z",
+  "letto_il": "2026-12-14T08:14:52Z",
   "account": {
     "username": "glispiegoni",
     "follower": 58,
@@ -14,30 +14,30 @@
       "permalink": "https://www.instagram.com/reel/Dg5Pb3oMPj9/",
       "pubblicato_il": "2026-12-13T15:51:32+0000",
       "tipo": "REELS",
-      "like": 0,
+      "like": 4,
       "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 0,
+      "copertura": 142,
+      "visualizzazioni": 162,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 0,
-      "tempo_medio_ms": 0,
-      "abbandono_3s": 0
+      "interazioni": 4,
+      "tempo_medio_ms": 7254,
+      "abbandono_3s": 50
     },
     {
       "media_id": "18120843671113364",
       "permalink": "https://www.instagram.com/reel/Dg2nTR2zpQ_/",
       "pubblicato_il": "2026-12-12T15:22:28+0000",
       "tipo": "REELS",
-      "like": 40,
+      "like": 41,
       "commenti": 0,
-      "copertura": 1159,
-      "visualizzazioni": 1290,
+      "copertura": 1161,
+      "visualizzazioni": 1292,
       "salvataggi": 4,
       "condivisioni": 2,
-      "interazioni": 47,
-      "tempo_medio_ms": 21449,
-      "abbandono_3s": 42.5
+      "interazioni": 48,
+      "tempo_medio_ms": 21456,
+      "abbandono_3s": 42.4
     },
     {
       "media_id": "18662868853063394",
@@ -451,12 +451,12 @@
       "tipo": "REELS",
       "like": 95,
       "commenti": 3,
-      "copertura": 5019,
-      "visualizzazioni": 5514,
+      "copertura": 5020,
+      "visualizzazioni": 5515,
       "salvataggi": 20,
       "condivisioni": 39,
       "interazioni": 162,
-      "tempo_medio_ms": 22492,
+      "tempo_medio_ms": 22488,
       "abbandono_3s": 37.1
     },
     {
