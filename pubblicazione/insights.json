@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-14T15:22:49Z",
+  "letto_il": "2026-12-14T15:51:13Z",
   "account": {
     "username": "glispiegoni",
     "follower": 58,
@@ -17,7 +17,7 @@
       "like": 0,
       "commenti": 0,
       "copertura": 0,
-      "visualizzazioni": 0,
+      "visualizzazioni": 17,
       "salvataggi": 0,
       "condivisioni": 0,
       "interazioni": 0,
@@ -31,13 +31,13 @@
       "tipo": "REELS",
       "like": 9,
       "commenti": 0,
-      "copertura": 528,
-      "visualizzazioni": 644,
+      "copertura": 619,
+      "visualizzazioni": 748,
       "salvataggi": 1,
       "condivisioni": 0,
       "interazioni": 10,
-      "tempo_medio_ms": 7482,
-      "abbandono_3s": 52.7
+      "tempo_medio_ms": 7922,
+      "abbandono_3s": 53
     },
     {
       "media_id": "18120843671113364",
@@ -106,13 +106,13 @@
       "tipo": "REELS",
       "like": 12,
       "commenti": 0,
-      "copertura": 1088,
+      "copertura": 1090,
       "visualizzazioni": 1275,
       "salvataggi": 1,
       "condivisioni": 4,
       "interazioni": 17,
-      "tempo_medio_ms": 16432,
-      "abbandono_3s": 45.1
+      "tempo_medio_ms": 16418,
+      "abbandono_3s": 45.2
     },
     {
       "media_id": "17878921974692073",
