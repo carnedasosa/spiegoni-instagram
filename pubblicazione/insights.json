@@ -1,14 +1,29 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-15T05:37:54Z",
+  "letto_il": "2026-12-15T15:22:23Z",
   "account": {
     "username": "glispiegoni",
     "follower": 58,
     "seguiti": 6,
-    "post": 34
+    "post": 35
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "18167842471500530",
+      "permalink": "https://www.instagram.com/reel/Dg-VmIVAtF3/",
+      "pubblicato_il": "2026-12-15T15:21:45+0000",
+      "tipo": "REELS",
+      "like": 0,
+      "commenti": 0,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 0,
+      "tempo_medio_ms": 0,
+      "abbandono_3s": 0
+    },
     {
       "media_id": "18136786474685073",
       "permalink": "https://www.instagram.com/reel/Dg7w26JgFvb/",
@@ -16,13 +31,13 @@
       "tipo": "REELS",
       "like": 0,
       "commenti": 0,
-      "copertura": 107,
-      "visualizzazioni": 119,
+      "copertura": 110,
+      "visualizzazioni": 123,
       "salvataggi": 0,
       "condivisioni": 0,
       "interazioni": 0,
-      "tempo_medio_ms": 7307,
-      "abbandono_3s": 61.9
+      "tempo_medio_ms": 7205,
+      "abbandono_3s": 63
     },
     {
       "media_id": "17922747057532393",
