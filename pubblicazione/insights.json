@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-16T12:53:02Z",
+  "letto_il": "2026-12-16T21:41:16Z",
   "account": {
     "username": "glispiegoni",
     "follower": 58,
@@ -14,15 +14,15 @@
       "permalink": "https://www.instagram.com/reel/Dg-VmIVAtF3/",
       "pubblicato_il": "2026-12-15T15:21:45+0000",
       "tipo": "REELS",
-      "like": 23,
+      "like": 24,
       "commenti": 0,
-      "copertura": 1064,
-      "visualizzazioni": 1270,
+      "copertura": 1079,
+      "visualizzazioni": 1300,
       "salvataggi": 2,
       "condivisioni": 0,
-      "interazioni": 27,
-      "tempo_medio_ms": 19065,
-      "abbandono_3s": 33.1
+      "interazioni": 28,
+      "tempo_medio_ms": 18970,
+      "abbandono_3s": 32.8
     },
     {
       "media_id": "18136786474685073",
@@ -137,11 +137,11 @@
       "like": 17,
       "commenti": 0,
       "copertura": 1133,
-      "visualizzazioni": 1233,
+      "visualizzazioni": 1234,
       "salvataggi": 3,
       "condivisioni": 2,
       "interazioni": 22,
-      "tempo_medio_ms": 17136,
+      "tempo_medio_ms": 17161,
       "abbandono_3s": 47.8
     },
     {
@@ -151,13 +151,13 @@
       "tipo": "REELS",
       "like": 21,
       "commenti": 0,
-      "copertura": 1351,
-      "visualizzazioni": 1523,
+      "copertura": 1353,
+      "visualizzazioni": 1524,
       "salvataggi": 8,
       "condivisioni": 3,
       "interazioni": 32,
-      "tempo_medio_ms": 20865,
-      "abbandono_3s": 37.4
+      "tempo_medio_ms": 20854,
+      "abbandono_3s": 37.5
     },
     {
       "media_id": "18113363039309407",
@@ -226,12 +226,12 @@
       "tipo": "REELS",
       "like": 64,
       "commenti": 2,
-      "copertura": 2635,
-      "visualizzazioni": 2899,
+      "copertura": 2636,
+      "visualizzazioni": 2900,
       "salvataggi": 5,
       "condivisioni": 9,
       "interazioni": 81,
-      "tempo_medio_ms": 17215,
+      "tempo_medio_ms": 17227,
       "abbandono_3s": 42.4
     },
     {
