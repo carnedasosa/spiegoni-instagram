@@ -39,6 +39,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | lunedì 14 dicembre 2026 16:00 | 12_costco | Brand contro brand | pubblicato |
 | martedì 15 dicembre 2026 16:00 | 43_aerei_curve | Tecnologia spiegata in 3D | pubblicato |
 | sabato 19 dicembre 2026 16:00 | 27_booking | Se è gratis, chi paga? | in calendario |
+| domenica 20 dicembre 2026 16:00 | 45_amazon_magazzini | Tecnologia spiegata in 3D | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -648,6 +649,20 @@ Nel 2020, davanti all'Antitrust italiana, Booking si è impegnata a precisare ch
 Fonti: AGCM, provvedimento 28176 del 2020; Teubner e Graul, 2020. Il video è fatto tutto in codice e non è affiliato a Booking.com.
 
 #booking #viaggi #marketing
+
+## 45_amazon_magazzini (domenica 20 dicembre 2026, 16:00)
+
+Perché nei magazzini Amazon la merce è messa a caso?
+
+Se metti tutti i libri insieme e finiscono in fondo, per ogni ordine fai chilometri. Se metti vicino all'uscita quello che si vende di più, domani cambia la moda e devi spostare tutto. E tra dieci cover uguali, prendere quella sbagliata è un attimo.
+
+Allora ogni articolo va nel primo posto libero, accanto a cose diverse, e il computer ricorda dov'è. Un libro vicino a un dentifricio non lo confondi.
+
+Lo scrive Amazon: tutta la merce dei suoi centri è sistemata a caso. Gli scaffali li porta un robot, e nel 2025 è entrato in servizio il milionesimo. Si chiama stoccaggio casuale.
+
+Fonti: Amazon, 2019 e giugno 2025. Il video è fatto tutto in codice e non è affiliato ad Amazon.
+
+#amazon #logistica #curiosità
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
