@@ -36,8 +36,9 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | venerdì 11 dicembre 2026 16:00 | 17_duty_free | Il negozio ti sta manipolando | pubblicato |
 | sabato 12 dicembre 2026 16:00 | 08_ferrari_lamborghini | Brand contro brand | pubblicato |
 | domenica 13 dicembre 2026 16:00 | 25_google | Se è gratis, chi paga? | pubblicato |
-| lunedì 14 dicembre 2026 16:00 | 12_costco | Brand contro brand | in calendario |
-| martedì 15 dicembre 2026 16:00 | 43_aerei_curve | Tecnologia spiegata in 3D | in calendario |
+| lunedì 14 dicembre 2026 16:00 | 12_costco | Brand contro brand | pubblicato |
+| martedì 15 dicembre 2026 16:00 | 43_aerei_curve | Tecnologia spiegata in 3D | pubblicato |
+| sabato 19 dicembre 2026 16:00 | 27_booking | Se è gratis, chi paga? | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -633,6 +634,20 @@ Poi vento e meteo spostano un po' la rotta, ma la base resta quella. Si chiama r
 Le distanze le ho calcolate sulle coordinate degli aeroporti di Fiumicino e Los Angeles. Il video è fatto tutto in codice.
 
 #aerei #geografia #curiosità
+
+## 27_booking (sabato 19 dicembre 2026, 16:00)
+
+Su Booking leggi "ne resta solo una". L'hotel è davvero quasi pieno?
+
+Non per forza. Guarda cosa c'è scritto accanto: "a questo prezzo". Il numero conta solo quel tipo di camera, con quella tariffa. E solo su Booking, dove è l'hotel a decidere quante camere mettere in vendita.
+
+Scriverlo in evidenza funziona: quando una cosa sta finendo decidiamo prima, e ci sembra pure migliore.
+
+Nel 2020, davanti all'Antitrust italiana, Booking si è impegnata a precisare che quel numero vale per il suo sito e per quella camera. Quindi ne resta una, sì, ma non vuol dire che l'hotel sia pieno. Si chiama effetto scarsità.
+
+Fonti: AGCM, provvedimento 28176 del 2020; Teubner e Graul, 2020. Il video è fatto tutto in codice e non è affiliato a Booking.com.
+
+#booking #viaggi #marketing
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
