@@ -40,6 +40,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | martedì 15 dicembre 2026 16:00 | 43_aerei_curve | Tecnologia spiegata in 3D | pubblicato |
 | sabato 19 dicembre 2026 16:00 | 27_booking | Se è gratis, chi paga? | in calendario |
 | domenica 20 dicembre 2026 16:00 | 45_amazon_magazzini | Tecnologia spiegata in 3D | in calendario |
+| lunedì 21 dicembre 2026 16:00 | 30_temu | Se è gratis, chi paga? | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -663,6 +664,20 @@ Lo scrive Amazon: tutta la merce dei suoi centri è sistemata a caso. Gli scaffa
 Fonti: Amazon, 2019 e giugno 2025. Il video è fatto tutto in codice e non è affiliato ad Amazon.
 
 #amazon #logistica #curiosità
+
+## 30_temu (lunedì 21 dicembre 2026, 16:00)
+
+Come faceva Temu a mandarti dalla Cina un pacco da pochi euro?
+
+Un container ci mette settimane, e poi qualcuno deve stoccare e vendere tutto. Allora i pacchetti partono uno alla volta, direttamente verso casa tua. Ma ogni pacco passa la dogana, e dogana vuol dire dazi.
+
+In Europa, fino a giugno 2026, sotto i 150 euro i dazi non si pagavano. L'IVA sì. Nel 2024 sono arrivate 4,6 miliardi di spedizioni così, il 91% dalla Cina.
+
+Dal 1° luglio 2026 c'è un dazio fisso di 3 euro per ogni tipo di articolo, e da novembre una tassa di gestione di 2 euro. Quella soglia si chiamava de minimis.
+
+Fonti: Commissione europea, Parlamento europeo, Reg. UE 2026/382. Il video è fatto tutto in codice e non è affiliato a Temu.
+
+#temu #dogana #economia
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
