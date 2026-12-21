@@ -298,6 +298,14 @@
       "caption": "Come faceva Temu a mandarti dalla Cina un pacco da pochi euro?\n\nUn container ci mette settimane, e poi qualcuno deve stoccare e vendere tutto. Allora i pacchetti partono uno alla volta, direttamente verso casa tua. Ma ogni pacco passa la dogana, e dogana vuol dire dazi.\n\nIn Europa, fino a giugno 2026, sotto i 150 euro i dazi non si pagavano. L'IVA sì. Nel 2024 sono arrivate 4,6 miliardi di spedizioni così, il 91% dalla Cina.\n\nDal 1° luglio 2026 c'è un dazio fisso di 3 euro per ogni tipo di articolo, e da novembre una tassa di gestione di 2 euro. Quella soglia si chiamava de minimis.\n\nFonti: Commissione europea, Parlamento europeo, Reg. UE 2026/382. Il video è fatto tutto in codice e non è affiliato a Temu.\n\n#temu #dogana #economia"
     },
     {
+      "id": "40_shazam",
+      "quando": "2026-12-22T16:00",
+      "rubrica": "Tecnologia spiegata in 3D",
+      "video": "40_shazam.mp4",
+      "copertina": "40_shazam-cover.jpg",
+      "caption": "Come fa Shazam a riconoscere una canzone in un bar pieno di gente, tra voci, bicchieri e traffico?\n\nConfrontare il suono nota per nota non funziona: la tua registrazione è piena di rumore e non somiglia a nessuna canzone. Allora il suono diventa un'immagine, lo spettrogramma: il tempo in orizzontale, le frequenze in verticale.\n\nIl trucco è tenere solo i picchi più forti, quelli che il rumore non riesce a coprire. Restano dei puntini sparsi come stelle, e il suo inventore, Avery Wang, la chiama proprio così: mappa di costellazioni. Le stelle si collegano a coppie e il disegno si cerca nell'archivio. Nel 2003 l'archivio aveva già 1,8 milioni di canzoni.\n\nQuel disegno si chiama impronta acustica.\n\nFonte: A. Wang, \"An Industrial-Strength Audio Search Algorithm\", ISMIR 2003. Il video è fatto tutto in codice e non è affiliato a Shazam o Apple.\n\n#shazam #musica #tecnologia"
+    },
+    {
       "id": "26_palestra",
       "quando": "2027-01-04T16:00",
       "rubrica": "Se è gratis, chi paga?",

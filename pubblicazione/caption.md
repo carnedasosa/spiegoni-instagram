@@ -38,9 +38,10 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | domenica 13 dicembre 2026 16:00 | 25_google | Se è gratis, chi paga? | pubblicato |
 | lunedì 14 dicembre 2026 16:00 | 12_costco | Brand contro brand | pubblicato |
 | martedì 15 dicembre 2026 16:00 | 43_aerei_curve | Tecnologia spiegata in 3D | pubblicato |
-| sabato 19 dicembre 2026 16:00 | 27_booking | Se è gratis, chi paga? | in calendario |
-| domenica 20 dicembre 2026 16:00 | 45_amazon_magazzini | Tecnologia spiegata in 3D | in calendario |
-| lunedì 21 dicembre 2026 16:00 | 30_temu | Se è gratis, chi paga? | in calendario |
+| sabato 19 dicembre 2026 16:00 | 27_booking | Se è gratis, chi paga? | pubblicato |
+| domenica 20 dicembre 2026 16:00 | 45_amazon_magazzini | Tecnologia spiegata in 3D | pubblicato |
+| lunedì 21 dicembre 2026 16:00 | 30_temu | Se è gratis, chi paga? | pubblicato |
+| martedì 22 dicembre 2026 16:00 | 40_shazam | Tecnologia spiegata in 3D | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -678,6 +679,20 @@ Dal 1° luglio 2026 c'è un dazio fisso di 3 euro per ogni tipo di articolo, e d
 Fonti: Commissione europea, Parlamento europeo, Reg. UE 2026/382. Il video è fatto tutto in codice e non è affiliato a Temu.
 
 #temu #dogana #economia
+
+## 40_shazam (martedì 22 dicembre 2026, 16:00)
+
+Come fa Shazam a riconoscere una canzone in un bar pieno di gente, tra voci, bicchieri e traffico?
+
+Confrontare il suono nota per nota non funziona: la tua registrazione è piena di rumore e non somiglia a nessuna canzone. Allora il suono diventa un'immagine, lo spettrogramma: il tempo in orizzontale, le frequenze in verticale.
+
+Il trucco è tenere solo i picchi più forti, quelli che il rumore non riesce a coprire. Restano dei puntini sparsi come stelle, e il suo inventore, Avery Wang, la chiama proprio così: mappa di costellazioni. Le stelle si collegano a coppie e il disegno si cerca nell'archivio. Nel 2003 l'archivio aveva già 1,8 milioni di canzoni.
+
+Quel disegno si chiama impronta acustica.
+
+Fonte: A. Wang, "An Industrial-Strength Audio Search Algorithm", ISMIR 2003. Il video è fatto tutto in codice e non è affiliato a Shazam o Apple.
+
+#shazam #musica #tecnologia
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
