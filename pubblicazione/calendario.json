@@ -330,6 +330,14 @@
       "caption": "Perché la copertina che vedi su Netflix è diversa da quella che vedo io, per lo stesso titolo?\n\nScegliere la più bella per tutti non basta: c'è chi ama le commedie e chi le storie d'amore, e su ogni titolo gli occhi si fermano in media 1,8 secondi.\n\nUna gara a metà (metà vede una copertina, metà l'altra) funziona, ma intanto metà degli spettatori vede quella sbagliata, e alla fine ne resta di nuovo una sola.\n\nIl trucco è pensare a una fila di slot machine: punti quasi sempre su quella che paga meglio e ogni tanto provi le altre. Netflix ha raccontato di fare così, scegliendo l'immagine che funziona con i tuoi gusti e provandone ogni tanto un'altra per imparare.\n\nSi chiama bandito multibraccio. Per la precisione, la versione che tiene conto di chi guarda si chiama bandito contestuale.\n\nFonti: Netflix, \"The Power of a Picture\" (2016); J. Basilico, Netflix, \"Artwork Personalization\", QCon SF 2018. Le copertine nel video sono inventate. Il video è fatto tutto in codice e non è affiliato a Netflix.\n\n#netflix #algoritmi #tecnologia"
     },
     {
+      "id": "47_kodak",
+      "quando": "2026-12-26T16:00",
+      "rubrica": "L'errore da miliardi",
+      "video": "47_kodak.mp4",
+      "copertina": "47_kodak-cover.jpg",
+      "caption": "Perché Kodak ha inventato la fotocamera digitale e poi l'ha lasciata nel cassetto?\n\nNon era solo perché funzionava male. Nel 1975 la prima faceva foto da 100 per 100 pixel e ci metteva 23 secondi a salvarle su una cassetta. Ma nel 1989 lo stesso ingegnere, Steven Sasson, con un collega ne costruisce una moderna, con la scheda di memoria. Funziona, e non la vendono lo stesso.\n\nIl motivo è nei soldi: Kodak vende rullini, li finisci e li ricompri. Una digitale il rullino non lo usa, e, come racconta Sasson, a lui dicono chiaro che venderla toglierebbe vendite alla pellicola.\n\nPiù tardi Kodak le digitali le ha vendute, ma i rullini sono crollati lo stesso e nel 2012 l'azienda ha chiesto protezione dai creditori.\n\nLa paura di farsi concorrenza da soli si chiama cannibalizzazione.\n\nFonti: IEEE Spectrum, storia della prima fotocamera digitale; il racconto di Steven Sasson al New York Times (2015); AP, 19 gennaio 2012. Il video è fatto tutto in codice e non è affiliato a Kodak.\n\n#kodak #fotografia #storia"
+    },
+    {
       "id": "26_palestra",
       "quando": "2027-01-04T16:00",
       "rubrica": "Se è gratis, chi paga?",

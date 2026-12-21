@@ -45,6 +45,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | mercoledì 23 dicembre 2026 16:00 | 24_fortnite | Se è gratis, chi paga? | in calendario |
 | giovedì 24 dicembre 2026 16:00 | 35_nutella | Made in Italy | in calendario |
 | venerdì 25 dicembre 2026 16:00 | 28_netflix | Se è gratis, chi paga? | in calendario |
+| sabato 26 dicembre 2026 16:00 | 47_kodak | L'errore da miliardi | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -744,6 +745,22 @@ Si chiama bandito multibraccio. Per la precisione, la versione che tiene conto d
 Fonti: Netflix, "The Power of a Picture" (2016); J. Basilico, Netflix, "Artwork Personalization", QCon SF 2018. Le copertine nel video sono inventate. Il video è fatto tutto in codice e non è affiliato a Netflix.
 
 #netflix #algoritmi #tecnologia
+
+## 47_kodak (sabato 26 dicembre 2026, 16:00)
+
+Perché Kodak ha inventato la fotocamera digitale e poi l'ha lasciata nel cassetto?
+
+Non era solo perché funzionava male. Nel 1975 la prima faceva foto da 100 per 100 pixel e ci metteva 23 secondi a salvarle su una cassetta. Ma nel 1989 lo stesso ingegnere, Steven Sasson, con un collega ne costruisce una moderna, con la scheda di memoria. Funziona, e non la vendono lo stesso.
+
+Il motivo è nei soldi: Kodak vende rullini, li finisci e li ricompri. Una digitale il rullino non lo usa, e, come racconta Sasson, a lui dicono chiaro che venderla toglierebbe vendite alla pellicola.
+
+Più tardi Kodak le digitali le ha vendute, ma i rullini sono crollati lo stesso e nel 2012 l'azienda ha chiesto protezione dai creditori.
+
+La paura di farsi concorrenza da soli si chiama cannibalizzazione.
+
+Fonti: IEEE Spectrum, storia della prima fotocamera digitale; il racconto di Steven Sasson al New York Times (2015); AP, 19 gennaio 2012. Il video è fatto tutto in codice e non è affiliato a Kodak.
+
+#kodak #fotografia #storia
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
