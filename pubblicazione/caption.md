@@ -46,6 +46,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | giovedì 24 dicembre 2026 16:00 | 35_nutella | Made in Italy | in calendario |
 | venerdì 25 dicembre 2026 16:00 | 28_netflix | Se è gratis, chi paga? | in calendario |
 | sabato 26 dicembre 2026 16:00 | 47_kodak | L'errore da miliardi | in calendario |
+| domenica 27 dicembre 2026 16:00 | 10_shein | Brand contro brand | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -761,6 +762,22 @@ La paura di farsi concorrenza da soli si chiama cannibalizzazione.
 Fonti: IEEE Spectrum, storia della prima fotocamera digitale; il racconto di Steven Sasson al New York Times (2015); AP, 19 gennaio 2012. Il video è fatto tutto in codice e non è affiliato a Kodak.
 
 #kodak #fotografia #storia
+
+## 10_shein (domenica 27 dicembre 2026, 16:00)
+
+Come fa Shein ad avere migliaia di vestiti nuovi ogni giorno senza riempire i magazzini?
+
+Produrre una montagna di capi è un rischio: se sbagli la moda, ti resta tutto in magazzino. Farne pochi non basta: se vanno a ruba, finiscono subito.
+
+Il trucco è fare di ogni vestito un primo lotto da 100, al massimo 200 pezzi, metterlo online e guardare cosa succede. Non piace? Ti fermi. Piace? Ne ordini subito altri. Così si può provare di tutto: nel 2021 gli articoli nuovi erano tra 2.000 e 10.000 al giorno.
+
+Il magazzino resta leggero. Le promesse verdi, meno: nel 2025 l'Antitrust italiana ha multato la società dei suoi siti europei per 1 milione di euro, per messaggi ambientali ingannevoli.
+
+Produrre dopo aver visto cosa si vende si chiama produzione on demand.
+
+Fonti: Shein, "On-Demand Fashion" (dati dichiarati dall'azienda); Rest of World, dicembre 2021; AGCM, caso PS12709, agosto 2025. Il video è fatto tutto in codice e non è affiliato a Shein.
+
+#shein #moda #ecommerce
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
