@@ -44,6 +44,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | martedì 22 dicembre 2026 16:00 | 40_shazam | Tecnologia spiegata in 3D | in calendario |
 | mercoledì 23 dicembre 2026 16:00 | 24_fortnite | Se è gratis, chi paga? | in calendario |
 | giovedì 24 dicembre 2026 16:00 | 35_nutella | Made in Italy | in calendario |
+| venerdì 25 dicembre 2026 16:00 | 28_netflix | Se è gratis, chi paga? | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -727,6 +728,22 @@ Nocciole al posto del cacao: a Torino lo facevano già nell'Ottocento. Si chiama
 Fonti: storia ufficiale di Nutella; ingredienti dal test Altroconsumo di settembre 2026. Il video è fatto tutto in codice e non è affiliato a Ferrero.
 
 #nutella #cioccolato #storia
+
+## 28_netflix (venerdì 25 dicembre 2026, 16:00)
+
+Perché la copertina che vedi su Netflix è diversa da quella che vedo io, per lo stesso titolo?
+
+Scegliere la più bella per tutti non basta: c'è chi ama le commedie e chi le storie d'amore, e su ogni titolo gli occhi si fermano in media 1,8 secondi.
+
+Una gara a metà (metà vede una copertina, metà l'altra) funziona, ma intanto metà degli spettatori vede quella sbagliata, e alla fine ne resta di nuovo una sola.
+
+Il trucco è pensare a una fila di slot machine: punti quasi sempre su quella che paga meglio e ogni tanto provi le altre. Netflix ha raccontato di fare così, scegliendo l'immagine che funziona con i tuoi gusti e provandone ogni tanto un'altra per imparare.
+
+Si chiama bandito multibraccio. Per la precisione, la versione che tiene conto di chi guarda si chiama bandito contestuale.
+
+Fonti: Netflix, "The Power of a Picture" (2016); J. Basilico, Netflix, "Artwork Personalization", QCon SF 2018. Le copertine nel video sono inventate. Il video è fatto tutto in codice e non è affiliato a Netflix.
+
+#netflix #algoritmi #tecnologia
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 

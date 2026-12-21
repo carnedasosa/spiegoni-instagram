@@ -322,6 +322,14 @@
       "caption": "Perché nella Nutella ci sono più nocciole che cacao, se è una crema \"al cacao\"?\n\nIl gusto c'entra, ma la storia comincia da un problema: dopo la guerra il cacao quasi non si trova. Allora Pietro Ferrero guarda cosa c'è in Piemonte, le nocciole, e ne mette tante con un pizzico di cacao.\n\nNel 1946 ne esce un panetto da tagliare a fette e mettere sul pane. Nel 1951 diventa una crema più facile da spalmare, e nel 1964 arriva il primo vasetto di Nutella.\n\nOggi i primi due ingredienti sono zucchero e olio di palma, ma le nocciole (13%) battono ancora il cacao (7,4%).\n\nNocciole al posto del cacao: a Torino lo facevano già nell'Ottocento. Si chiama gianduia.\n\nFonti: storia ufficiale di Nutella; ingredienti dal test Altroconsumo di settembre 2026. Il video è fatto tutto in codice e non è affiliato a Ferrero.\n\n#nutella #cioccolato #storia"
     },
     {
+      "id": "28_netflix",
+      "quando": "2026-12-25T16:00",
+      "rubrica": "Se è gratis, chi paga?",
+      "video": "28_netflix.mp4",
+      "copertina": "28_netflix-cover.jpg",
+      "caption": "Perché la copertina che vedi su Netflix è diversa da quella che vedo io, per lo stesso titolo?\n\nScegliere la più bella per tutti non basta: c'è chi ama le commedie e chi le storie d'amore, e su ogni titolo gli occhi si fermano in media 1,8 secondi.\n\nUna gara a metà (metà vede una copertina, metà l'altra) funziona, ma intanto metà degli spettatori vede quella sbagliata, e alla fine ne resta di nuovo una sola.\n\nIl trucco è pensare a una fila di slot machine: punti quasi sempre su quella che paga meglio e ogni tanto provi le altre. Netflix ha raccontato di fare così, scegliendo l'immagine che funziona con i tuoi gusti e provandone ogni tanto un'altra per imparare.\n\nSi chiama bandito multibraccio. Per la precisione, la versione che tiene conto di chi guarda si chiama bandito contestuale.\n\nFonti: Netflix, \"The Power of a Picture\" (2016); J. Basilico, Netflix, \"Artwork Personalization\", QCon SF 2018. Le copertine nel video sono inventate. Il video è fatto tutto in codice e non è affiliato a Netflix.\n\n#netflix #algoritmi #tecnologia"
+    },
+    {
       "id": "26_palestra",
       "quando": "2027-01-04T16:00",
       "rubrica": "Se è gratis, chi paga?",
