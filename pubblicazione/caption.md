@@ -42,6 +42,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | domenica 20 dicembre 2026 16:00 | 45_amazon_magazzini | Tecnologia spiegata in 3D | pubblicato |
 | lunedì 21 dicembre 2026 16:00 | 30_temu | Se è gratis, chi paga? | pubblicato |
 | martedì 22 dicembre 2026 16:00 | 40_shazam | Tecnologia spiegata in 3D | in calendario |
+| mercoledì 23 dicembre 2026 16:00 | 24_fortnite | Se è gratis, chi paga? | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -693,6 +694,22 @@ Quel disegno si chiama impronta acustica.
 Fonte: A. Wang, "An Industrial-Strength Audio Search Algorithm", ISMIR 2003. Il video è fatto tutto in codice e non è affiliato a Shazam o Apple.
 
 #shazam #musica #tecnologia
+
+## 24_fortnite (mercoledì 23 dicembre 2026, 16:00)
+
+Perché nei videogiochi paghi in gemme, monete e V-Bucks, e quasi mai direttamente in euro?
+
+Non è solo scena: quelle monete le compri con soldi veri. Su Fortnite 800 V-Bucks costano 8,99 €. Poi una skin costa 1.500 e, per sapere quanto spendi davvero, devi fermarti a fare il conto.
+
+E se il pacchetto non corrisponde al prezzo, ti avanzano monete che non volevi. Fortnite oggi ti fa comprare solo quelle che ti mancano, ma il conto resta da fare.
+
+Secondo la rete europea delle autorità per i consumatori, la moneta del gioco ti stacca dal denaro vero e così è più facile spendere di più. Nel 2025 hanno chiesto di mostrare sempre anche il prezzo in euro.
+
+Quella moneta si chiama valuta virtuale.
+
+Fonti: listino V-Bucks in euro (2026); rete CPC, "Key Principles on In-game Virtual Currencies", marzo 2025. Il video è fatto tutto in codice e non è affiliato a Epic Games o Fortnite.
+
+#videogiochi #fortnite #consumatori
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 

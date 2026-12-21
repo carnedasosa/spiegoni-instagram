@@ -306,6 +306,14 @@
       "caption": "Come fa Shazam a riconoscere una canzone in un bar pieno di gente, tra voci, bicchieri e traffico?\n\nConfrontare il suono nota per nota non funziona: la tua registrazione è piena di rumore e non somiglia a nessuna canzone. Allora il suono diventa un'immagine, lo spettrogramma: il tempo in orizzontale, le frequenze in verticale.\n\nIl trucco è tenere solo i picchi più forti, quelli che il rumore non riesce a coprire. Restano dei puntini sparsi come stelle, e il suo inventore, Avery Wang, la chiama proprio così: mappa di costellazioni. Le stelle si collegano a coppie e il disegno si cerca nell'archivio. Nel 2003 l'archivio aveva già 1,8 milioni di canzoni.\n\nQuel disegno si chiama impronta acustica.\n\nFonte: A. Wang, \"An Industrial-Strength Audio Search Algorithm\", ISMIR 2003. Il video è fatto tutto in codice e non è affiliato a Shazam o Apple.\n\n#shazam #musica #tecnologia"
     },
     {
+      "id": "24_fortnite",
+      "quando": "2026-12-23T16:00",
+      "rubrica": "Se è gratis, chi paga?",
+      "video": "24_fortnite.mp4",
+      "copertina": "24_fortnite-cover.jpg",
+      "caption": "Perché nei videogiochi paghi in gemme, monete e V-Bucks, e quasi mai direttamente in euro?\n\nNon è solo scena: quelle monete le compri con soldi veri. Su Fortnite 800 V-Bucks costano 8,99 €. Poi una skin costa 1.500 e, per sapere quanto spendi davvero, devi fermarti a fare il conto.\n\nE se il pacchetto non corrisponde al prezzo, ti avanzano monete che non volevi. Fortnite oggi ti fa comprare solo quelle che ti mancano, ma il conto resta da fare.\n\nSecondo la rete europea delle autorità per i consumatori, la moneta del gioco ti stacca dal denaro vero e così è più facile spendere di più. Nel 2025 hanno chiesto di mostrare sempre anche il prezzo in euro.\n\nQuella moneta si chiama valuta virtuale.\n\nFonti: listino V-Bucks in euro (2026); rete CPC, \"Key Principles on In-game Virtual Currencies\", marzo 2025. Il video è fatto tutto in codice e non è affiliato a Epic Games o Fortnite.\n\n#videogiochi #fortnite #consumatori"
+    },
+    {
       "id": "26_palestra",
       "quando": "2027-01-04T16:00",
       "rubrica": "Se è gratis, chi paga?",
