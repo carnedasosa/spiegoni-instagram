@@ -43,6 +43,7 @@ Generato da `./reel ig carica` (repository IG-3-trucchi): non modificarlo a mano
 | lunedì 21 dicembre 2026 16:00 | 30_temu | Se è gratis, chi paga? | pubblicato |
 | martedì 22 dicembre 2026 16:00 | 40_shazam | Tecnologia spiegata in 3D | in calendario |
 | mercoledì 23 dicembre 2026 16:00 | 24_fortnite | Se è gratis, chi paga? | in calendario |
+| giovedì 24 dicembre 2026 16:00 | 35_nutella | Made in Italy | in calendario |
 | lunedì 4 gennaio 2027 16:00 | 26_palestra | Se è gratis, chi paga? | in calendario |
 
 ## 03_coca_vs_pepsi (martedì 3 novembre 2026, 16:00)
@@ -710,6 +711,22 @@ Quella moneta si chiama valuta virtuale.
 Fonti: listino V-Bucks in euro (2026); rete CPC, "Key Principles on In-game Virtual Currencies", marzo 2025. Il video è fatto tutto in codice e non è affiliato a Epic Games o Fortnite.
 
 #videogiochi #fortnite #consumatori
+
+## 35_nutella (giovedì 24 dicembre 2026, 16:00)
+
+Perché nella Nutella ci sono più nocciole che cacao, se è una crema "al cacao"?
+
+Il gusto c'entra, ma la storia comincia da un problema: dopo la guerra il cacao quasi non si trova. Allora Pietro Ferrero guarda cosa c'è in Piemonte, le nocciole, e ne mette tante con un pizzico di cacao.
+
+Nel 1946 ne esce un panetto da tagliare a fette e mettere sul pane. Nel 1951 diventa una crema più facile da spalmare, e nel 1964 arriva il primo vasetto di Nutella.
+
+Oggi i primi due ingredienti sono zucchero e olio di palma, ma le nocciole (13%) battono ancora il cacao (7,4%).
+
+Nocciole al posto del cacao: a Torino lo facevano già nell'Ottocento. Si chiama gianduia.
+
+Fonti: storia ufficiale di Nutella; ingredienti dal test Altroconsumo di settembre 2026. Il video è fatto tutto in codice e non è affiliato a Ferrero.
+
+#nutella #cioccolato #storia
 
 ## 26_palestra (lunedì 4 gennaio 2027, 16:00)
 
