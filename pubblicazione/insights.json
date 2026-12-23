@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-22T21:26:09Z",
+  "letto_il": "2026-12-23T01:42:59Z",
   "account": {
     "username": "glispiegoni",
-    "follower": 100,
+    "follower": 101,
     "seguiti": 3,
     "post": 5
   },
@@ -16,42 +16,42 @@
       "tipo": "REELS",
       "like": 38,
       "commenti": 1,
-      "copertura": 1322,
-      "visualizzazioni": 1670,
+      "copertura": 1396,
+      "visualizzazioni": 1746,
       "salvataggi": 6,
       "condivisioni": 0,
       "interazioni": 45,
-      "tempo_medio_ms": 18387,
-      "abbandono_3s": 36.4
+      "tempo_medio_ms": 18243,
+      "abbandono_3s": 36.7
     },
     {
       "media_id": "18356660734250071",
       "permalink": "https://www.instagram.com/reel/DhNybyMpV95/",
       "pubblicato_il": "2026-12-21T15:22:16+0000",
       "tipo": "REELS",
-      "like": 424,
+      "like": 434,
       "commenti": 5,
-      "copertura": 28451,
-      "visualizzazioni": 41140,
-      "salvataggi": 39,
+      "copertura": 30034,
+      "visualizzazioni": 43194,
+      "salvataggi": 42,
       "condivisioni": 17,
-      "interazioni": 491,
-      "tempo_medio_ms": 27088,
-      "abbandono_3s": 25.4
+      "interazioni": 505,
+      "tempo_medio_ms": 27418,
+      "abbandono_3s": 25.3
     },
     {
       "media_id": "18078229787782080",
       "permalink": "https://www.instagram.com/reel/DhLMn8Wg_CC/",
       "pubblicato_il": "2026-12-20T15:13:26+0000",
       "tipo": "REELS",
-      "like": 277,
-      "commenti": 3,
-      "copertura": 12162,
-      "visualizzazioni": 16290,
-      "salvataggi": 45,
-      "condivisioni": 20,
-      "interazioni": 346,
-      "tempo_medio_ms": 23723,
+      "like": 284,
+      "commenti": 4,
+      "copertura": 12597,
+      "visualizzazioni": 16829,
+      "salvataggi": 48,
+      "condivisioni": 22,
+      "interazioni": 359,
+      "tempo_medio_ms": 23779,
       "abbandono_3s": 30.3
     },
     {
@@ -66,7 +66,7 @@
       "salvataggi": 1,
       "condivisioni": 0,
       "interazioni": 20,
-      "tempo_medio_ms": 13099,
+      "tempo_medio_ms": 13089,
       "abbandono_3s": 39.2
     },
     {
