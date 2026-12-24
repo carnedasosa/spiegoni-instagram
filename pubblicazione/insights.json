@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-24T15:22:37Z",
+  "letto_il": "2026-12-24T15:51:29Z",
   "account": {
     "username": "glispiegoni",
-    "follower": 106,
+    "follower": 107,
     "seguiti": 4,
     "post": 7
   },
@@ -17,7 +17,7 @@
       "like": 0,
       "commenti": 0,
       "copertura": 0,
-      "visualizzazioni": 0,
+      "visualizzazioni": 93,
       "salvataggi": 0,
       "condivisioni": 0,
       "interazioni": 0,
@@ -29,14 +29,14 @@
       "permalink": "https://www.instagram.com/reel/DhS8DJQAnYO/",
       "pubblicato_il": "2026-12-23T15:22:33+0000",
       "tipo": "REELS",
-      "like": 111,
+      "like": 113,
       "commenti": 0,
-      "copertura": 3601,
-      "visualizzazioni": 4743,
+      "copertura": 3660,
+      "visualizzazioni": 4778,
       "salvataggi": 7,
       "condivisioni": 0,
-      "interazioni": 118,
-      "tempo_medio_ms": 23049,
+      "interazioni": 120,
+      "tempo_medio_ms": 23054,
       "abbandono_3s": 24.3
     },
     {
@@ -59,14 +59,14 @@
       "permalink": "https://www.instagram.com/reel/DhNybyMpV95/",
       "pubblicato_il": "2026-12-21T15:22:16+0000",
       "tipo": "REELS",
-      "like": 463,
+      "like": 464,
       "commenti": 5,
-      "copertura": 34391,
-      "visualizzazioni": 49295,
+      "copertura": 34452,
+      "visualizzazioni": 49417,
       "salvataggi": 50,
       "condivisioni": 17,
-      "interazioni": 544,
-      "tempo_medio_ms": 27242,
+      "interazioni": 545,
+      "tempo_medio_ms": 27241,
       "abbandono_3s": 25.4
     },
     {
@@ -76,12 +76,12 @@
       "tipo": "REELS",
       "like": 307,
       "commenti": 5,
-      "copertura": 13616,
-      "visualizzazioni": 18246,
+      "copertura": 13640,
+      "visualizzazioni": 18261,
       "salvataggi": 52,
       "condivisioni": 22,
       "interazioni": 388,
-      "tempo_medio_ms": 23762,
+      "tempo_medio_ms": 23758,
       "abbandono_3s": 30.2
     },
     {
@@ -96,8 +96,8 @@
       "salvataggi": 1,
       "condivisioni": 0,
       "interazioni": 22,
-      "tempo_medio_ms": 13059,
-      "abbandono_3s": 39.4
+      "tempo_medio_ms": 13049,
+      "abbandono_3s": 39.5
     },
     {
       "media_id": "18167842471500530",
