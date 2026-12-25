@@ -1,27 +1,42 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-25T08:55:16Z",
+  "letto_il": "2026-12-25T15:22:30Z",
   "account": {
     "username": "glispiegoni",
     "follower": 111,
     "seguiti": 4,
-    "post": 7
+    "post": 8
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "18139039937492396",
+      "permalink": "https://www.instagram.com/reel/DhYFmXst_6H/",
+      "pubblicato_il": "2026-12-25T15:22:14+0000",
+      "tipo": "REELS",
+      "like": 0,
+      "commenti": 0,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 0,
+      "tempo_medio_ms": 0,
+      "abbandono_3s": 0
+    },
     {
       "media_id": "18229614067354894",
       "permalink": "https://www.instagram.com/reel/DhVgzjGhpd4/",
       "pubblicato_il": "2026-12-24T15:22:16+0000",
       "tipo": "REELS",
-      "like": 14,
+      "like": 15,
       "commenti": 0,
-      "copertura": 1150,
-      "visualizzazioni": 1335,
+      "copertura": 1188,
+      "visualizzazioni": 1378,
       "salvataggi": 1,
       "condivisioni": 0,
-      "interazioni": 15,
-      "tempo_medio_ms": 11545,
+      "interazioni": 16,
+      "tempo_medio_ms": 11583,
       "abbandono_3s": 41.5
     },
     {
@@ -31,13 +46,13 @@
       "tipo": "REELS",
       "like": 117,
       "commenti": 0,
-      "copertura": 3834,
-      "visualizzazioni": 4978,
+      "copertura": 3847,
+      "visualizzazioni": 4995,
       "salvataggi": 9,
       "condivisioni": 0,
       "interazioni": 126,
-      "tempo_medio_ms": 22896,
-      "abbandono_3s": 24.5
+      "tempo_medio_ms": 22856,
+      "abbandono_3s": 24.6
     },
     {
       "media_id": "17981410098176835",
@@ -46,43 +61,43 @@
       "tipo": "REELS",
       "like": 43,
       "commenti": 2,
-      "copertura": 1629,
-      "visualizzazioni": 2013,
+      "copertura": 1633,
+      "visualizzazioni": 2018,
       "salvataggi": 8,
       "condivisioni": 0,
       "interazioni": 53,
-      "tempo_medio_ms": 17955,
-      "abbandono_3s": 37.1
+      "tempo_medio_ms": 17939,
+      "abbandono_3s": 37.2
     },
     {
       "media_id": "18356660734250071",
       "permalink": "https://www.instagram.com/reel/DhNybyMpV95/",
       "pubblicato_il": "2026-12-21T15:22:16+0000",
       "tipo": "REELS",
-      "like": 482,
+      "like": 493,
       "commenti": 5,
-      "copertura": 36360,
-      "visualizzazioni": 52089,
+      "copertura": 36857,
+      "visualizzazioni": 53203,
       "salvataggi": 54,
-      "condivisioni": 17,
-      "interazioni": 567,
-      "tempo_medio_ms": 27186,
-      "abbandono_3s": 25.4
+      "condivisioni": 18,
+      "interazioni": 579,
+      "tempo_medio_ms": 27115,
+      "abbandono_3s": 25.5
     },
     {
       "media_id": "18078229787782080",
       "permalink": "https://www.instagram.com/reel/DhLMn8Wg_CC/",
       "pubblicato_il": "2026-12-20T15:13:26+0000",
       "tipo": "REELS",
-      "like": 315,
+      "like": 316,
       "commenti": 5,
-      "copertura": 14043,
-      "visualizzazioni": 18730,
-      "salvataggi": 53,
+      "copertura": 14182,
+      "visualizzazioni": 18870,
+      "salvataggi": 54,
       "condivisioni": 22,
-      "interazioni": 397,
-      "tempo_medio_ms": 23760,
-      "abbandono_3s": 30.2
+      "interazioni": 399,
+      "tempo_medio_ms": 23754,
+      "abbandono_3s": 30.3
     },
     {
       "media_id": "18145724887622561",
@@ -92,11 +107,11 @@
       "like": 20,
       "commenti": 1,
       "copertura": 1200,
-      "visualizzazioni": 1408,
+      "visualizzazioni": 1409,
       "salvataggi": 1,
       "condivisioni": 0,
       "interazioni": 22,
-      "tempo_medio_ms": 13068,
+      "tempo_medio_ms": 13075,
       "abbandono_3s": 39.4
     },
     {
@@ -107,12 +122,12 @@
       "like": 26,
       "commenti": 0,
       "copertura": 1115,
-      "visualizzazioni": 1343,
+      "visualizzazioni": 1344,
       "salvataggi": 2,
       "condivisioni": 0,
       "interazioni": 30,
-      "tempo_medio_ms": 18992,
-      "abbandono_3s": 32.6
+      "tempo_medio_ms": 18978,
+      "abbandono_3s": 32.7
     }
   ],
   "errore": null
