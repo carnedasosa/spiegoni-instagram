@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-26T15:21:19Z",
+  "letto_il": "2026-12-26T15:51:30Z",
   "account": {
     "username": "glispiegoni",
     "follower": 114,
@@ -14,15 +14,15 @@
       "permalink": "https://www.instagram.com/reel/DhapoEOh8Dd/",
       "pubblicato_il": "2026-12-26T15:15:10+0000",
       "tipo": "REELS",
-      "like": 0,
+      "like": 2,
       "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 1,
-      "salvataggi": 0,
+      "copertura": 2,
+      "visualizzazioni": 138,
+      "salvataggi": 1,
       "condivisioni": 0,
-      "interazioni": 0,
-      "tempo_medio_ms": 0,
-      "abbandono_3s": 0
+      "interazioni": 3,
+      "tempo_medio_ms": 17489,
+      "abbandono_3s": 1.7
     },
     {
       "media_id": "18139039937492396",
@@ -31,12 +31,12 @@
       "tipo": "REELS",
       "like": 19,
       "commenti": 0,
-      "copertura": 1337,
-      "visualizzazioni": 1539,
+      "copertura": 1339,
+      "visualizzazioni": 1540,
       "salvataggi": 0,
       "condivisioni": 0,
       "interazioni": 19,
-      "tempo_medio_ms": 12243,
+      "tempo_medio_ms": 12236,
       "abbandono_3s": 30
     },
     {
@@ -66,7 +66,7 @@
       "salvataggi": 9,
       "condivisioni": 0,
       "interazioni": 126,
-      "tempo_medio_ms": 22845,
+      "tempo_medio_ms": 22839,
       "abbandono_3s": 24.5
     },
     {
@@ -76,12 +76,12 @@
       "tipo": "REELS",
       "like": 43,
       "commenti": 2,
-      "copertura": 1646,
+      "copertura": 1647,
       "visualizzazioni": 2035,
       "salvataggi": 8,
       "condivisioni": 0,
       "interazioni": 53,
-      "tempo_medio_ms": 17919,
+      "tempo_medio_ms": 17912,
       "abbandono_3s": 37.1
     },
     {
@@ -91,12 +91,12 @@
       "tipo": "REELS",
       "like": 522,
       "commenti": 6,
-      "copertura": 40119,
-      "visualizzazioni": 58972,
+      "copertura": 40202,
+      "visualizzazioni": 59066,
       "salvataggi": 59,
       "condivisioni": 20,
       "interazioni": 619,
-      "tempo_medio_ms": 27269,
+      "tempo_medio_ms": 27264,
       "abbandono_3s": 25.6
     },
     {
@@ -111,7 +111,7 @@
       "salvataggi": 56,
       "condivisioni": 23,
       "interazioni": 411,
-      "tempo_medio_ms": 23782,
+      "tempo_medio_ms": 23781,
       "abbandono_3s": 30.3
     },
     {
