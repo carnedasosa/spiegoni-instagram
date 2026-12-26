@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-25T21:33:12Z",
+  "letto_il": "2026-12-26T01:42:21Z",
   "account": {
     "username": "glispiegoni",
-    "follower": 111,
+    "follower": 114,
     "seguiti": 4,
     "post": 8
   },
@@ -14,14 +14,14 @@
       "permalink": "https://www.instagram.com/reel/DhYFmXst_6H/",
       "pubblicato_il": "2026-12-25T15:22:14+0000",
       "tipo": "REELS",
-      "like": 16,
+      "like": 17,
       "commenti": 0,
-      "copertura": 1269,
-      "visualizzazioni": 1458,
+      "copertura": 1280,
+      "visualizzazioni": 1477,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 16,
-      "tempo_medio_ms": 12408,
+      "interazioni": 17,
+      "tempo_medio_ms": 12400,
       "abbandono_3s": 29.8
     },
     {
@@ -31,13 +31,13 @@
       "tipo": "REELS",
       "like": 15,
       "commenti": 0,
-      "copertura": 1199,
-      "visualizzazioni": 1385,
+      "copertura": 1203,
+      "visualizzazioni": 1389,
       "salvataggi": 1,
       "condivisioni": 0,
       "interazioni": 16,
-      "tempo_medio_ms": 11560,
-      "abbandono_3s": 41.6
+      "tempo_medio_ms": 11559,
+      "abbandono_3s": 41.8
     },
     {
       "media_id": "18125548232082092",
@@ -46,12 +46,12 @@
       "tipo": "REELS",
       "like": 117,
       "commenti": 0,
-      "copertura": 3860,
-      "visualizzazioni": 5008,
+      "copertura": 3873,
+      "visualizzazioni": 5016,
       "salvataggi": 9,
       "condivisioni": 0,
       "interazioni": 126,
-      "tempo_medio_ms": 22864,
+      "tempo_medio_ms": 22846,
       "abbandono_3s": 24.6
     },
     {
@@ -61,27 +61,27 @@
       "tipo": "REELS",
       "like": 43,
       "commenti": 2,
-      "copertura": 1636,
-      "visualizzazioni": 2024,
+      "copertura": 1643,
+      "visualizzazioni": 2030,
       "salvataggi": 8,
       "condivisioni": 0,
       "interazioni": 53,
-      "tempo_medio_ms": 17949,
-      "abbandono_3s": 37.1
+      "tempo_medio_ms": 17918,
+      "abbandono_3s": 37.2
     },
     {
       "media_id": "18356660734250071",
       "permalink": "https://www.instagram.com/reel/DhNybyMpV95/",
       "pubblicato_il": "2026-12-21T15:22:16+0000",
       "tipo": "REELS",
-      "like": 504,
+      "like": 514,
       "commenti": 5,
-      "copertura": 38202,
-      "visualizzazioni": 55381,
+      "copertura": 39255,
+      "visualizzazioni": 56904,
       "salvataggi": 56,
       "condivisioni": 20,
-      "interazioni": 596,
-      "tempo_medio_ms": 26976,
+      "interazioni": 607,
+      "tempo_medio_ms": 26951,
       "abbandono_3s": 25.6
     },
     {
@@ -89,15 +89,15 @@
       "permalink": "https://www.instagram.com/reel/DhLMn8Wg_CC/",
       "pubblicato_il": "2026-12-20T15:13:26+0000",
       "tipo": "REELS",
-      "like": 322,
+      "like": 324,
       "commenti": 5,
-      "copertura": 14287,
-      "visualizzazioni": 19064,
-      "salvataggi": 55,
+      "copertura": 14388,
+      "visualizzazioni": 19214,
+      "salvataggi": 56,
       "condivisioni": 23,
-      "interazioni": 407,
-      "tempo_medio_ms": 23758,
-      "abbandono_3s": 30.3
+      "interazioni": 410,
+      "tempo_medio_ms": 23782,
+      "abbandono_3s": 30.2
     },
     {
       "media_id": "18145724887622561",
@@ -107,12 +107,12 @@
       "like": 20,
       "commenti": 1,
       "copertura": 1200,
-      "visualizzazioni": 1410,
+      "visualizzazioni": 1413,
       "salvataggi": 1,
       "condivisioni": 0,
       "interazioni": 22,
-      "tempo_medio_ms": 13075,
-      "abbandono_3s": 39.4
+      "tempo_medio_ms": 13055,
+      "abbandono_3s": 39.5
     },
     {
       "media_id": "18167842471500530",
@@ -121,13 +121,13 @@
       "tipo": "REELS",
       "like": 26,
       "commenti": 0,
-      "copertura": 1117,
-      "visualizzazioni": 1345,
+      "copertura": 1119,
+      "visualizzazioni": 1347,
       "salvataggi": 2,
       "condivisioni": 0,
       "interazioni": 30,
-      "tempo_medio_ms": 18966,
-      "abbandono_3s": 32.7
+      "tempo_medio_ms": 18969,
+      "abbandono_3s": 32.6
     }
   ],
   "errore": null
