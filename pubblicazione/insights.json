@@ -1,27 +1,42 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-27T10:06:06Z",
+  "letto_il": "2026-12-27T15:52:27Z",
   "account": {
     "username": "glispiegoni",
-    "follower": 115,
+    "follower": 116,
     "seguiti": 4,
-    "post": 9
+    "post": 10
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "18125023768777571",
+      "permalink": "https://www.instagram.com/reel/DhdSpfVIv2-/",
+      "pubblicato_il": "2026-12-27T15:52:09+0000",
+      "tipo": "REELS",
+      "like": 0,
+      "commenti": 0,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 0,
+      "tempo_medio_ms": 0,
+      "abbandono_3s": 0
+    },
     {
       "media_id": "18294316891292038",
       "permalink": "https://www.instagram.com/reel/DhapoEOh8Dd/",
       "pubblicato_il": "2026-12-26T15:15:10+0000",
       "tipo": "REELS",
-      "like": 28,
+      "like": 29,
       "commenti": 0,
-      "copertura": 1137,
-      "visualizzazioni": 1416,
+      "copertura": 1138,
+      "visualizzazioni": 1417,
       "salvataggi": 3,
       "condivisioni": 0,
-      "interazioni": 31,
-      "tempo_medio_ms": 16668,
+      "interazioni": 32,
+      "tempo_medio_ms": 16656,
       "abbandono_3s": 37.6
     },
     {
@@ -61,12 +76,12 @@
       "tipo": "REELS",
       "like": 118,
       "commenti": 0,
-      "copertura": 3907,
-      "visualizzazioni": 5051,
+      "copertura": 3920,
+      "visualizzazioni": 5056,
       "salvataggi": 9,
       "condivisioni": 0,
       "interazioni": 127,
-      "tempo_medio_ms": 22813,
+      "tempo_medio_ms": 22806,
       "abbandono_3s": 24.5
     },
     {
@@ -76,12 +91,12 @@
       "tipo": "REELS",
       "like": 43,
       "commenti": 2,
-      "copertura": 1652,
-      "visualizzazioni": 2040,
+      "copertura": 1653,
+      "visualizzazioni": 2041,
       "salvataggi": 8,
       "condivisioni": 0,
       "interazioni": 53,
-      "tempo_medio_ms": 17889,
+      "tempo_medio_ms": 17883,
       "abbandono_3s": 37.2
     },
     {
@@ -89,15 +104,15 @@
       "permalink": "https://www.instagram.com/reel/DhNybyMpV95/",
       "pubblicato_il": "2026-12-21T15:22:16+0000",
       "tipo": "REELS",
-      "like": 540,
+      "like": 544,
       "commenti": 6,
-      "copertura": 42036,
-      "visualizzazioni": 61861,
+      "copertura": 42510,
+      "visualizzazioni": 62497,
       "salvataggi": 61,
       "condivisioni": 21,
-      "interazioni": 640,
-      "tempo_medio_ms": 27127,
-      "abbandono_3s": 25.6
+      "interazioni": 644,
+      "tempo_medio_ms": 27137,
+      "abbandono_3s": 25.7
     },
     {
       "media_id": "18078229787782080",
