@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-29T11:40:14Z",
+  "letto_il": "2026-12-29T15:21:31Z",
   "account": {
     "username": "glispiegoni",
-    "follower": 116,
+    "follower": 117,
     "seguiti": 4,
     "post": 10
   },
@@ -104,14 +104,14 @@
       "permalink": "https://www.instagram.com/reel/DhNybyMpV95/",
       "pubblicato_il": "2026-12-21T15:22:16+0000",
       "tipo": "REELS",
-      "like": 551,
+      "like": 552,
       "commenti": 7,
-      "copertura": 44591,
-      "visualizzazioni": 65285,
+      "copertura": 44810,
+      "visualizzazioni": 65608,
       "salvataggi": 65,
       "condivisioni": 22,
-      "interazioni": 658,
-      "tempo_medio_ms": 26996,
+      "interazioni": 659,
+      "tempo_medio_ms": 26974,
       "abbandono_3s": 25.7
     },
     {
@@ -122,11 +122,11 @@
       "like": 325,
       "commenti": 6,
       "copertura": 14501,
-      "visualizzazioni": 19323,
+      "visualizzazioni": 19324,
       "salvataggi": 56,
       "condivisioni": 23,
       "interazioni": 412,
-      "tempo_medio_ms": 23797,
+      "tempo_medio_ms": 23795,
       "abbandono_3s": 30.3
     },
     {
